@@ -1,0 +1,145 @@
+{
+ "registry_components": [
+  "azureweave",
+  "gobazelforge",
+  "hackpulse",
+  "jaxnexus",
+  "lambdaloom",
+  "oracleforge",
+  "swiftsculpt",
+  "watsonweft"
+ ],
+ "capabilities": {
+  "project:generate": [
+   "hackpulse",
+   "jaxnexus",
+   "lambdaloom",
+   "oracleforge"
+  ],
+  "telemetry:serve": [
+   "hackpulse"
+  ],
+  "factory:build": [
+   "hackpulse",
+   "jaxnexus",
+   "lambdaloom",
+   "oracleforge"
+  ],
+  "factory:test": [
+   "hackpulse",
+   "jaxnexus",
+   "lambdaloom",
+   "oracleforge"
+  ],
+  "inference:serve": [
+   "jaxnexus"
+  ],
+  "lambda:invoke": [
+   "lambdaloom"
+  ],
+  "records:serve": [
+   "oracleforge"
+  ]
+ },
+ "projects": {
+  "jaxnexus": "/home/hatch/workspace/JAVA1KIND-UEAF/evidence/demo-run-v0.2.0/project-jaxnexus",
+  "hackpulse": "/home/hatch/workspace/JAVA1KIND-UEAF/evidence/demo-run-v0.2.0/project-hackpulse",
+  "lambdaloom": "/home/hatch/workspace/JAVA1KIND-UEAF/evidence/demo-run-v0.2.0/project-lambdaloom",
+  "oracleforge": "/home/hatch/workspace/JAVA1KIND-UEAF/evidence/demo-run-v0.2.0/project-oracleforge"
+ },
+ "blocked_factories": [
+  "oracleforge"
+ ],
+ "workflow": {
+  "workflow_id": "1c6a84a665e0",
+  "final_state": "SUCCEEDED",
+  "steps": {
+   "scan-jaxnexus": {
+    "state": "SUCCEEDED",
+    "attempts": 1,
+    "detail": "0 secret findings"
+   },
+   "scan-hackpulse": {
+    "state": "SUCCEEDED",
+    "attempts": 1,
+    "detail": "0 secret findings"
+   },
+   "scan-lambdaloom": {
+    "state": "SUCCEEDED",
+    "attempts": 1,
+    "detail": "0 secret findings"
+   },
+   "scan-oracleforge": {
+    "state": "SUCCEEDED",
+    "attempts": 1,
+    "detail": "0 secret findings"
+   },
+   "rebuild-cache": {
+    "state": "SUCCEEDED",
+    "attempts": 2,
+    "detail": "cache rebuilt on retry"
+   },
+   "provenance": {
+    "state": "SUCCEEDED",
+    "attempts": 1,
+    "detail": "provenance verified for ['hackpulse', 'jaxnexus', 'lambdaloom', 'oracleforge']"
+   }
+  },
+  "order": [
+   "scan-jaxnexus",
+   "scan-hackpulse",
+   "scan-lambdaloom",
+   "scan-oracleforge",
+   "rebuild-cache",
+   "provenance"
+  ]
+ },
+ "secret_findings": [],
+ "qualification": {
+  "generated_at": "2026-10-30T19:35:06Z",
+  "components": {
+   "jaxnexus": {
+    "generate": true,
+    "build": true,
+    "test": true,
+    "verdict": "PASS"
+   },
+   "hackpulse": {
+    "generate": true,
+    "build": true,
+    "test": true,
+    "verdict": "PASS"
+   },
+   "lambdaloom": {
+    "generate": true,
+    "build": true,
+    "test": true,
+    "verdict": "PASS"
+   },
+   "oracleforge": {
+    "generate": true,
+    "build": "BLOCKED_DEPENDENCY",
+    "test": "BLOCKED_DEPENDENCY",
+    "verdict": "BLOCKED_DEPENDENCY"
+   }
+  },
+  "blocked_components": [
+   "oracleforge"
+  ],
+  "security_critical_or_high": 0,
+  "provenance_verified": true,
+  "verdict": "QUALIFIED_WITHIN_SCOPE",
+  "scope_note": "Qualification covers the local platform scope tested; it is not production certification. Excluded from scope as BLOCKED_DEPENDENCY: oracleforge."
+ },
+ "sbom_components": 21,
+ "toolchains": {
+  "python": "READY",
+  "javascript": "READY",
+  "java": "BLOCKED_DEPENDENCY",
+  "go": "BLOCKED_DEPENDENCY",
+  "rust": "BLOCKED_DEPENDENCY",
+  "csharp": "BLOCKED_DEPENDENCY",
+  "swift": "BLOCKED_DEPENDENCY",
+  "hack": "BLOCKED_DEPENDENCY"
+ }
+}

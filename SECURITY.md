@@ -1,0 +1,11 @@
+# Security
+
+**Implemented and tested:** RBAC (admin/operator/auditor/viewer) with SHA-256-hashed tokens; shared policy engine (secrets-in-artifacts denial, unlicensed-capability denial, missing-toolchain denial, deploy-approval requirement); real secret-pattern scanning; SBOM generation; SHA-256 artifact provenance with tamper detection; HMAC-signed licenses; bounded execution (no shell, timeout, env allowlist, output caps, isolated cwd); fail-closed approval checkpoints.
+
+**Isolated execution (v0.2):** `ueaf.sandbox.run_isolated` runs commands in new mount/PID/IPC/UTS (and by default network) namespaces, on a tmpfs copy of the work directory with supervisor-mediated copy-back, under rlimits, dropped to uid 65534 when UEAF runs as root, with env scrubbing and a hard timeout. It **fails closed** when the namespace runtime is unavailable. Postures: `network=none` = no network at all (this container lacks CAP_NET_ADMIN, so loopback cannot be raised inside a fresh net namespace); `network=loopback` = host loopback shared for in-process HTTP tests — process/filesystem isolation only, **not** network isolation, and every result records which posture ran. Where the sandbox is unavailable (e.g. macOS), `run_preferred` falls back to bounded execution and records the downgrade in the result.
+
+**Honest limits:**
+- The namespace sandbox is strong local isolation, not a certified container boundary; for hostile multi-tenant workloads, run UEAF itself inside a VM boundary you control.
+- License enforcement is entitlement management for honest customers, not DRM.
+- Archive 2.0 source material carries findings (SECURITY-FINDINGS.json in `discovery/`): SEC-01 private SSH key — **locally resolved 2026-10-30** (copies destroyed/cleaned, see `security/SEC-01-CREDENTIAL-ROTATION.md`); rotation completes only on owner confirmation that the old public key was revoked everywhere. SEC-02 remote-code-install patterns in legacy setup scripts (do not run unreviewed), SEC-03 third-party GPL code (isolated), SEC-04 unverified compiled binary (not executed).
+- No secrets were found in UEAF's own source (a test guards this); the test suite plants a private-key fixture in a temp dir to prove the scanner catches exactly that pattern.

@@ -1,0 +1,3611 @@
+{
+  "total_files_including_deps": 5726,
+  "own_code_files": 721,
+  "files": [
+    {
+      "path": "Archive.zip",
+      "size": 16059582,
+      "sha256": "6ea3a77246986c4be268f55f4cfb5d17efd3f5b8f0e4342d84a05223eead9922"
+    },
+    {
+      "path": "nigga_get_paid/Enterprise-Grade Automation Frameworks Deployment.md",
+      "size": 11248,
+      "sha256": "71c975bb7a532ab4428f248170e18f118d0a97b27a1f77c4dbd5971a02c71d45"
+    },
+    {
+      "path": "nigga_get_paid/deploy_and_run_all.sh",
+      "size": 6043,
+      "sha256": "ed3eb0d3c4d427be1a046ced01d540f08943e55e65ae78a879d652d2f265333f"
+    },
+    {
+      "path": "nigga_get_paid/run_all.sh",
+      "size": 3378,
+      "sha256": "a81968aa90de99d2f5a729e526079b8c671cfc37c4687fbe8f5787863a4dc70a"
+    },
+    {
+      "path": "nigga_get_paid/Copyright \u252c\u2310 2025 Devin Benard Royal. All Rights Reserved",
+      "size": 60,
+      "sha256": "958eee4fbc48268408ab5d0ec38b344af929dc6047a2e060b5dbad2b582d0bf4"
+    },
+    {
+      "path": "_unzipped_Archive/microsoft_enterprise_framework.zip",
+      "size": 8082,
+      "sha256": "1dd85ffb4dafbdcc5d589e28232cb4eb77de0d10a885646ae832bd78934905b8"
+    },
+    {
+      "path": "_unzipped_Archive/Framework .pdf",
+      "size": 247392,
+      "sha256": "abf46c9c2e9da087354643df11e77daaae97d89f86dac648a8ffeb1b96d982f0"
+    },
+    {
+      "path": "_unzipped_Archive/amazon_enterprise_framework.zip",
+      "size": 13716,
+      "sha256": "165f17fb0567527a3251a517763a2ccdd5bba29cfc166400c5d9e4f7aa1cfd22"
+    },
+    {
+      "path": "_unzipped_Archive/apple_enterprise_framework.zip",
+      "size": 11063,
+      "sha256": "8e26078c6c4ead7a99c5b148b1ca1ce356bedf456c67c4d5483af565ac5bbec9"
+    },
+    {
+      "path": "_unzipped_Archive/enterprise_automation.zip",
+      "size": 1603553,
+      "sha256": "b9b31f3eab229cd500c29471f89ff8edd2fe9bc8ca45e099cb2b3e160f044629"
+    },
+    {
+      "path": "_unzipped_Archive/Enterprise_Framework_post_verified.zip",
+      "size": 16233,
+      "sha256": "3e92ea67721ab31cc23d77cdfa4c4d0ac07ad207692fbc372d6adf3601425cf4"
+    },
+    {
+      "path": "_unzipped_Archive/Enterprise-Meta-Builder.sh.zip",
+      "size": 6286,
+      "sha256": "70cb934f80beb1aed51895e7235629c628f41d673c9be7f04488be06ac83de90"
+    },
+    {
+      "path": "_unzipped_Archive/for each corporation .txt.zip",
+      "size": 6324,
+      "sha256": "ad54da89803062c9038d408cf0a45999428ce77f3b825f7c066768ec8a2a4924"
+    },
+    {
+      "path": "_unzipped_Archive/google_enterprise_framework.zip",
+      "size": 9414,
+      "sha256": "4265904b19b596da4bbd985222878296633952d695c26393eace8e705f80c86e"
+    },
+    {
+      "path": "_unzipped_Archive/ibm_enterprise_framework.zip",
+      "size": 7615,
+      "sha256": "0a970f3ada0d786d710d7142a29e3163ba707241f5c15fbf61e39e453bac3f78"
+    },
+    {
+      "path": "_unzipped_Archive/meta_enterprise_framework.zip",
+      "size": 16294988,
+      "sha256": "9652f8b2ddb9b514aec40baff60f71341fc185e6e4f324a69e3ce57bbe16530b"
+    },
+    {
+      "path": "_unzipped_Archive/openai_enterprise_framework.zip",
+      "size": 10335,
+      "sha256": "5de64f1998989bab0b8c569d21915f41fa361d64f69214dd98afca209b91fcfd"
+    },
+    {
+      "path": "_unzipped_Archive/oracle_enterprise_framework.zip",
+      "size": 10606,
+      "sha256": "7e97fa8561822fd9b26fb19ea7c2128d58b58baa8751e0945d97a87961681b10"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/setup.sh",
+      "size": 3656,
+      "sha256": "c8768f2ba0da0218f317dba3703a14c4d4b03daa9d16b775b1cbcc928c8e3334"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/LICENSE.md",
+      "size": 113,
+      "sha256": "b013172fc54c4de83d61f5e9057590c952803eac2c9a703084d7c856f525356d"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/Technical Explanation.md",
+      "size": 203,
+      "sha256": "6527e04fe1854635b9d1e2aa1cff4048172349c5e42ac7c86d517f916025a6c6"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/contacts.md",
+      "size": 127,
+      "sha256": "6c960a34da673d61e9cd7b5d39c09aeb97ebeb381e6c125f45df4e1ce769def7"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/README.md",
+      "size": 380,
+      "sha256": "765c653877a61e7bba360b8d65efd99280f2906de53efb7fbb79797e9ba67750"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/pitch-deck.md",
+      "size": 153,
+      "sha256": "1b022deaf71db68f2c339be458bdaaafedff4727c6ea74a554e61455eb5eb0cb"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/setup.sh",
+      "size": 4562,
+      "sha256": "94200fedb4f1024eb4755b9afe02e7e4e8c4aebd1a4db400dc00efe25d6113a1"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/LICENSE.md",
+      "size": 425,
+      "sha256": "79b3d46f476836d703e0c0aaa74a33ad71ecbe2a92bd45eab4800b31d7739e8b"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/Technical Explanation.md",
+      "size": 635,
+      "sha256": "abcd261f2828c6dcbf2ffc92fb8096367b775fce6a0eb3f6feb414fb5acb49da"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/contacts.md",
+      "size": 629,
+      "sha256": "56b5191bc29a47832e722afd26f539448194a6fbc3d04849671cfa756ca643b8"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/README.md",
+      "size": 794,
+      "sha256": "05cac26e4a28997ac519741a92b37f0f441a0a6a82f221311a77cdcb6470fd4e"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/pitch-deck.md",
+      "size": 519,
+      "sha256": "025fe6fbc989de4c5a2183b9bf1a4b4225a7bc56e3d79f3683fc366b911a7f90"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/setup.sh",
+      "size": 2619,
+      "sha256": "6bcd5ca39e2141752908481760537bbaf053f8f5c985b70e9203ffc8366b11ae"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/LICENSE.md",
+      "size": 185,
+      "sha256": "3c51320556d6ccde3da39fc6775d6ab0ad518409c2a27391edeaa74fda642649"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/Technical Explanation.md",
+      "size": 388,
+      "sha256": "a234e86bec2412be7ede52285064ad00f5247bdcdc4c56825d5d334f08ae85e1"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/contacts.md",
+      "size": 486,
+      "sha256": "0a0bc6c4113a288f495eddb136ed90ac364a5f3630955511e5069db2769cc63b"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/README.md",
+      "size": 478,
+      "sha256": "80e652d10f7097e78f80d020834f943021d8dd581564b7682e1360c1ecac12e7"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/pitch-deck.md",
+      "size": 254,
+      "sha256": "6a77f354097899015f4e1ab5fae0a23de6777eb873836418c8a8a0e1d60b7a23"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/setup.sh",
+      "size": 3153,
+      "sha256": "892d188673cf9592b9cd7fa796516d0e5371ffe87c619d6eff2579f2024d348b"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/LICENSE.md",
+      "size": 110,
+      "sha256": "02d6e11701c72d3c2674fd6321412459acf1d5f5dd9f14c1f529191fa1e9c7a5"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/Technical Explanation.md",
+      "size": 213,
+      "sha256": "5b35b3b7b365ce4533612d1bb741b25ecb239db4e05c89f9458388530b7a0958"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/contacts.md",
+      "size": 121,
+      "sha256": "8fcadbf2fca2fb7cd41d2897e96bfc101bec75268d4bc96b714665714e2ebddf"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/README.md",
+      "size": 385,
+      "sha256": "21444200c391ec6a61eb3869c30c5124b1a4bb8584db58daa5236e05e4b210df"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/pitch-deck.md",
+      "size": 149,
+      "sha256": "856c42b86ef805c831301714a7d6db9fdde325b17b9abd3fc7801369425acda9"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/setup.sh",
+      "size": 3397,
+      "sha256": "21233f9bd092f21a79bd27b5d5718b7eae4a2366bf2a29d0d130808729f115f9"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/LICENSE.md",
+      "size": 110,
+      "sha256": "e1135486190bb2bc1ab126684f2ab0818f65b2cc9a82c955d4a6cfa311b59543"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/Technical Explanation.md",
+      "size": 202,
+      "sha256": "290a07e7bd94612ac1fb6b99961950708f22240e093e5d3f0746c56f407b4f4f"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/contacts.md",
+      "size": 107,
+      "sha256": "8b582fff243e68d4c603aa63393230aef7920ac822dd63edf4d81c8aabbce0b1"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/README.md",
+      "size": 367,
+      "sha256": "7d3666dc65b722197add7e626791ce9991cbd6fb77d51a46637d797bcedd4736"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/pitch-deck.md",
+      "size": 145,
+      "sha256": "7ddc1ba21f6b033746efab63624c9f1148b34ec1402df1cbf7ba703a53ddfa1d"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/setup.sh",
+      "size": 3132,
+      "sha256": "9ac47702d80345da16285550223d3c7fd0ebd536e48ea9a5a39f7495f9c4f391"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/LICENSE.md",
+      "size": 113,
+      "sha256": "e568a60c0126e546b7ae75b8890af1fc26ad2a309570717234fca94646c2ee27"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/Technical Explanation.md",
+      "size": 187,
+      "sha256": "31ca64d7ce76decdde1c769084b13510aebabf9f6611e1c682071a227baa29ab"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/contacts.md",
+      "size": 113,
+      "sha256": "49b46d333681848c5a98cdef92a9245fe70cf7c6c6be3e034bf31fbd1ce0bf2f"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/README.md",
+      "size": 384,
+      "sha256": "2433c91134f34109159748963d80ba796ba70f4df0ec2aa92ef2acac0fd7540a"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/pitch-deck.md",
+      "size": 147,
+      "sha256": "c635f3001572897d627e1a121f714beca3a7009995544760125a4dc556b848b9"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/master_20251028_103951.log",
+      "size": 150,
+      "sha256": "a45c92aaa7d6a39a8be682290af26b5ffa8971d2e82cc3e933bec655f6eeda30"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/summary.md",
+      "size": 729,
+      "sha256": "4ade4618b6836fd5c14626fb1939319026498d9387dfb70788248534dda92a0d"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/master_20251028_104453.log",
+      "size": 72,
+      "sha256": "2c3be8b326667f8f4736f206d0be7c234011fdddf9d8a542e73b1e6d93e2990b"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/master_20251028_104308.log",
+      "size": 72,
+      "sha256": "2c3be8b326667f8f4736f206d0be7c234011fdddf9d8a542e73b1e6d93e2990b"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/master_20251028_103511.log",
+      "size": 116,
+      "sha256": "b38a79a37b4d3bd02a363fcb30fc52ca7d073cc2bbe4a46e79ae367c71b08c13"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/master_20251028_104121.log",
+      "size": 150,
+      "sha256": "db90320d6617dc5f7b6d8801068008bd87a6d2c757766eee200a8b2471397172"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/master_20251028_103841.log",
+      "size": 150,
+      "sha256": "cdde78021af18236b6401906dee7860be9823626c3508c566c61cc351f7afa08"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/master_20251028_105124.log",
+      "size": 858,
+      "sha256": "51d51877f679ceeeace37ac506ad12f41431e77042ef6f5b581afd8c78f4d815"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/master_20251028_103352.log",
+      "size": 116,
+      "sha256": "b38a79a37b4d3bd02a363fcb30fc52ca7d073cc2bbe4a46e79ae367c71b08c13"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/setup.sh",
+      "size": 3387,
+      "sha256": "8cdef78890824bf1953f1baf92b951bff1a574ecfe1d41f3ed10e0f0757e734b"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/LICENSE.md",
+      "size": 111,
+      "sha256": "e5d3106b64ad3aa97bd13ba8a6fdcf88df3303228f8944a52183a3246afc1300"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/Technical Explanation.md",
+      "size": 180,
+      "sha256": "66fc7bc595b727fc8ebe1863e29a13fa95f9e6a30f4447209759be419e3a6550"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/contacts.md",
+      "size": 118,
+      "sha256": "4790b09d5a12c83f9552129205cbd5fae30307a3b97cc6c2f757f953897d65e6"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/README.md",
+      "size": 386,
+      "sha256": "28d72b24e2bbb4a3ce44845d3b8311302359b9a87996ac035cdeb1348162ca77"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/pitch-deck.md",
+      "size": 151,
+      "sha256": "a79bd380ab3dfc7155bda004b89ff7e98bf9a3b9d2a0cc6b699442c43856809b"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/setup.sh",
+      "size": 3265,
+      "sha256": "8c6844173e81f0273ae31a538f338a061fc26a2b5d4a312e3159d7228dbb3375"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/LICENSE.md",
+      "size": 115,
+      "sha256": "af8f14af0188ec3a2bb42151e75541b8cc74e612189da320fe821a4130d8162a"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/Technical Explanation.md",
+      "size": 314,
+      "sha256": "f87be26001ba728f86f633ef714d7b9e93da566a2e64c498b80c5bc599c22e44"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/contacts.md",
+      "size": 465,
+      "sha256": "b940b4c6f825585be7f2fcea7ba8310c7a0dcb37db7a019ade55435f514b5747"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/README.md",
+      "size": 374,
+      "sha256": "6b8c51329d2e1d445a05a6f50bf314a5730bdd61d4e824755ed2f9ad235c35a9"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/pitch-deck.md",
+      "size": 145,
+      "sha256": "16e2d5f2b426e3652c2e23b98aeb0159672a807b107adbc07763e7deac463b70"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/ecs-task.json",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/systemd/lambdaloom.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/db/schema.ddl",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/src/handler.rs",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/lambdaloom/generated/src/index.js",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/k8s-deployment.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/systemd/service.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/db/schema.sql",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/oracleforge/generated/src/HelloOracle.java",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/azure-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/systemd/service.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/db/powershell-script.ps1",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/azureweave/generated/src/HelloAzure.cs",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/graphql-schema.graphql",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/azure-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/k8s-deployment.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/systemd/gobazel.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/systemd/service.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/systemd/hackpulse.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/ml/model.pt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/ml/model.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/db/powershell-script.ps1",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/src/HelloAzure.cs",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/src/index.hack",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/hackpulse/generated/src/main.go",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/openshift-route.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/systemd/watsonweft.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/ai/watson-call.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/src/hello.cbl",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/watsonweft/generated/src/HelloWatson.java",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/xcodebuild.sh",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/metal/shader.metal",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/systemd/swiftsculpt.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/swiftsculpt/generated/src/App.swift",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/lambdaloom/setup.sh",
+      "size": 709,
+      "sha256": "f74713ab5a13382fb3fb54772ed57f2aea6159b45dd9e2b12da5b69aa0422756"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/oracleforge/setup.sh",
+      "size": 634,
+      "sha256": "7f830ea80ee9baa55f1a7f0e27e306610f6a0156fe7de7548d9853c06e68be2b"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/azureweave/setup.sh",
+      "size": 746,
+      "sha256": "0a2d6390155e2b6180bf3eca09966aaa852d7e7910468897721cfeb3a856319c"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/hackpulse/setup.sh",
+      "size": 579,
+      "sha256": "38e9f1a45b0609383cf45a9c9301cc5caa48e94d5c6b0ee337e2056d30684780"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/watsonweft/setup.sh",
+      "size": 627,
+      "sha256": "9d7a0c4c720b2ad16f375cbb008d2782f11044fb0ff2364847515788eb26716d"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/swiftsculpt/setup.sh",
+      "size": 517,
+      "sha256": "9f4fd1d0e62d234ceb6ced143c0ef5da1c2c46b0482cd8b1060a6c5e737d34bb"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/jaxnexus/setup.sh",
+      "size": 510,
+      "sha256": "9d8866e24b85d11db4a2a905129b5fe629627da1189be39caeba50537f59cedb"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/gobazelforge/setup.sh",
+      "size": 552,
+      "sha256": "26fd15e0a29261de2eec866e00d1a27792d6d58e8fd69c0b94aed29303f4b1b4"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/lambdaloom/logs/setup_20251028_105939.log",
+      "size": 85,
+      "sha256": "02e37e43936e441b8f438c32d326b303e82d6da59547502a71249a8fb196b77e"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/lambdaloom/generated/src/Cargo.lock",
+      "size": 154,
+      "sha256": "0f57fb1a09bdf04b7c6a3add8e01c848742a001a6ea35cc170a38bc6092a8b83"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/lambdaloom/generated/src/Cargo.toml",
+      "size": 112,
+      "sha256": "e4da101e51de2767fe6cd653fa2f5b4b3abc1a009a1179e1e5d4fdc793a52745"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/lambdaloom/generated/src/main.rs",
+      "size": 116,
+      "sha256": "ce8629f5478a32c0635ce336a44929f7ebebbf38c9ab7ddd31a5b2e385918721"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/oracleforge/logs/setup_20251028_105132.log",
+      "size": 497,
+      "sha256": "13cd81951d80b4b2b362b690f1899c7a5680cb65d96203fce8de270a1858b9be"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/oracleforge/logs/setup_20251028_104316.log",
+      "size": 275,
+      "sha256": "c47bf9f3b70358ce4db91eca4f1550cc971c35dacc5f0399d06475b3d02c9889"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/oracleforge/logs/setup_20251028_104507.log",
+      "size": 468,
+      "sha256": "15eecce0a0c39a1a0ab4a321bd44ad0360e5470e1a8dcd7b7b4d036a8dfa78cb"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/oracleforge/generated/src/HelloOracle.class",
+      "size": 433,
+      "sha256": "31cc519545196da98aee3d87dff451032270d549cda1c57306f8b1c3c0de9cc0"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/oracleforge/generated/src/HelloOracle.java",
+      "size": 197,
+      "sha256": "061b60b60674bb4ba189a6bf4b2658dab7419439385f45f60f7c89a77f7c6f26"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/azureweave/logs/setup_20251028_105546.log",
+      "size": 363,
+      "sha256": "0af14507a2f397efe07c51865fee82f7bf8b613ab6581d55e3d8d3c583268919"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/azureweave/generated/src/Program.cs",
+      "size": 107,
+      "sha256": "a515b4d35013a8f406ee750da9bf0b0036b6151b62589a65fb266fea17452fae"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/azureweave/generated/src/HelloAzure.csproj",
+      "size": 148,
+      "sha256": "0cac0e8649a8eb1c8b66497c0f50d3013533882bb7983afabdb4729deac903f4"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/hackpulse/logs/setup_20251028_105756.log",
+      "size": 237,
+      "sha256": "eda5f7677742de68e9fbc09cd9f082170e01a6fa7fd8c8332992bc930f0c87f3"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/hackpulse/generated/src/index.hack",
+      "size": 160,
+      "sha256": "8cd88152480da2e15efe355bcb3777a230f5c820ff33592c8b53ebd07f48ae45"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/watsonweft/logs/setup_20251028_105851.log",
+      "size": 88,
+      "sha256": "ec05a53b13545eeda568f9b70490ffe799d04043d317feee3cf2de9d7bb94e9c"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/watsonweft/generated/src/HelloWatson.class",
+      "size": 432,
+      "sha256": "e4689cb5a7dd69b40c5fe0c66087ebb5bdd6bda9ed3d6aa15d001b5b40d9f6a3"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/watsonweft/generated/src/HelloWatson.java",
+      "size": 196,
+      "sha256": "7e10f1d0ff7aec334a9a850ab82f16ea25ebfd364204929c964dcd1330f83b95"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/swiftsculpt/logs/setup_20251028_110028.log",
+      "size": 448,
+      "sha256": "17277c45b4c5416953977045c82c208a6f883d6aae0a4a6683665f049de787d6"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/swiftsculpt/generated/src/App.swift",
+      "size": 95,
+      "sha256": "946917b4cd2f3bd6ecc9aa716802cc4aaac04159dc729b2249aea8b119a52701"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/jaxnexus/logs/setup_20251028_110329.log",
+      "size": 92,
+      "sha256": "142284f04f874c73c28de23c82f2d7733b06264caa8ff6914db4da67597eda9b"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/jaxnexus/generated/src/train.py",
+      "size": 83,
+      "sha256": "8406a205ce2cc73f635764a20529c932115af8dacd6e76c00aba9611e8ee324f"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/gobazelforge/logs/setup_20251028_105645.log",
+      "size": 83,
+      "sha256": "f4fe5ee8c64862c3f7dcdde587af9c6ea082e127d3b0823ce28b02a5b26d73c2"
+    },
+    {
+      "path": "nigga_get_paid/all_frameworks/gobazelforge/generated/src/main.go",
+      "size": 144,
+      "sha256": "da5641e6e7cbbc51b79c1237f530e6813808f8338e5e9f084903db22afa13c7d"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/grpc.proto",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/systemd/jaxnexus.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/api/service.grpc",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/jaxnexus/generated/src/train.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/azure-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/k8s-deployment.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/systemd/gobazel.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/systemd/service.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/ml/model.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/db/powershell-script.ps1",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/src/HelloAzure.cs",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "nigga_get_paid/gobazelforge/generated/src/main.go",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/push_all.sh.save",
+      "size": 1177,
+      "sha256": "97bdb15126e6f349ac20797b9ad9b08ef1fee888e8276c66e061d1439acb229d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ssh.key.pub",
+      "size": 108,
+      "sha256": "fa776858a11c9fb142fa2c54c6c00d2177196bf2e23b30c8f914499fba3c9f4e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ssh.key",
+      "size": 464,
+      "sha256": "e11bd7271d06eee3b37352200dc9bddaa64e61c1306fbb17f1b3e93e6c1b9e4c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/enterprise_automation.txt",
+      "size": 3531,
+      "sha256": "2ebdf1227ebc796c491906e335ce66fd8c5495365e65e295e2c3eb82d6a93d55"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/Full Enterprise Cleanup + Docker Build Command.txt",
+      "size": 1946,
+      "sha256": "6434e778fa92f169d41a0df2e0b8cf1fbb85863c7111a669030e5b6d7aa57eb6"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/Jenkinsfile",
+      "size": 406,
+      "sha256": "25a67c17ac185a4336db611f6191f453a0a57671acf133ad885bb21ad9a839da"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/docker-compose.yml",
+      "size": 3728,
+      "sha256": "ca5e6aa6a95f0bddedc526f302a1912ffbdb433e722717b4c70c8eee2f53387f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/push_all.sh",
+      "size": 1156,
+      "sha256": "a639f204a103e2e52df2593ce08847df501e7e5885a88881b75ee5d22d2115dd"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/auto_deploy.sh",
+      "size": 2965,
+      "sha256": "93542bf52a46a9d738e898c002fd9042997d59d679235a25a22f09b11fcba68f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/aggregate_logs.sh",
+      "size": 101,
+      "sha256": "7095faafde6a79873f016514c21552cf89c4f0336aa30b94f7a63aef9a96e9f9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/Master Enterprise Prep Command.txt",
+      "size": 1390,
+      "sha256": "c51a905fc8ae3e30bbbef8e803b7d15e63d854da67faf9344edf82066c7af001"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/aegis.conf",
+      "size": 1588,
+      "sha256": "7f02de98bf0e1972855ad24ca4b60f01d61c265cf3b11b42d28bfeeb45b0c3e2"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/chimera.conf",
+      "size": 1628,
+      "sha256": "96d95a3e263303edec289ae291855ffb7a6ff84fe78f220c8384083f897a0c16"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/clarity.conf",
+      "size": 1639,
+      "sha256": "4df1a596034dbc7c65ab124702cd380b6fc37f70a8c6c61d43c3c418cf8f2c39"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/connect.conf",
+      "size": 1667,
+      "sha256": "0725dbf1d34c89223014e3374b9077097606fe5bec973920247b2982d1d5365a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/Enterprise-Meta-Builder.sh",
+      "size": 8986,
+      "sha256": "d816de3b7bdc44daa503ff2632e6905e29e03548ef2091410aad84d1c7ba83b1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/LICENSE",
+      "size": 623,
+      "sha256": "ed0844b1f6a9bff003f816cda516b3df438495efff9fd8e3e295926eea0018cd"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/orchard.conf",
+      "size": 1603,
+      "sha256": "5ef6cf5e88b75fe0c244ae82de268257ecd3eb37eb75dfaefdd3a068a9f6908f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/phase_2_generator.sh",
+      "size": 14886,
+      "sha256": "5dc19cc5f45736ff8e5d4c33e892a9691bd934577618496e7354ba56c92f0b58"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/README.md",
+      "size": 2615,
+      "sha256": "bcc8fd363e76f9dd7acedda1a96cc91104ac5f1d690d50923d71e130389c85ad"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/sentry.conf",
+      "size": 1632,
+      "sha256": "764aaed3fdd0500b0278e8c7e2df31b02bc668f0c308988d440b49a9caec874b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/synergy.conf",
+      "size": 1688,
+      "sha256": "3d3e03d460d21101e5447bade123db647abd52fcd03b0e14c291ea578a776324"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise_Framework_post_verified/veritas.conf",
+      "size": 1603,
+      "sha256": "2f79a37256c5005ebe56583928e965976d748fb4a70607c5eeefe91ebdd6f099"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_Enterprise-Meta-Builder.sh/Enterprise-Meta-Builder.sh",
+      "size": 16486,
+      "sha256": "3698eb4d077ed0b4a9eddcc48c7618c0e28e2e91869f12d0d85a8dcdd778929e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_for_each_corporation_.txt/for each corporation .txt",
+      "size": 15554,
+      "sha256": "8150f11ae92c1a3d7b54d3835b8991cfcdceb950dc8583ed5128ecc2f24a6afc"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/setup.sh",
+      "size": 738,
+      "sha256": "65960d47a94c52196fe05ed5973489e14d2483564ff4b479da72ddf69ed37103"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/Dockerfile",
+      "size": 317,
+      "sha256": "4bb033879c6511e8e9285e9bd3472d888e49b95cec838002056cba4365ad89d8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/Makefile",
+      "size": 329,
+      "sha256": "d354852b185c7944792a1d9473b9d615e62a23c8de25ee86e02020e538bc60d9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/README.md",
+      "size": 176,
+      "sha256": "926f9a15d1eb7a9111f78772e20bf5c1da112f265bfef6d3c4bf4d0e21989b61"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/LICENSE.md",
+      "size": 113,
+      "sha256": "073b78f595b586c4aeae81a5abf45d5b103da8834df8e883d0fb9d8f5706a9e3"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/pitch-deck.md",
+      "size": 84,
+      "sha256": "b6e352cf1a67f5a734cef3d667861633b668f20ca40a4323fb013c59cb48ed75"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/setup.sh",
+      "size": 1378,
+      "sha256": "bfdc91a410923207acbe02089725c73d9b718f81d06645412eefa5cabc95b5c0"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/Dockerfile",
+      "size": 407,
+      "sha256": "027e984a2074d8734f37d850f2c13c1c2d07bf63790d62cd83ad3c37952b83a5"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/Makefile",
+      "size": 646,
+      "sha256": "359623f1dd90223dccc686bebbc773f65058f603f748aa6679a640f5d99753e1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/cicd-pipeline.yaml",
+      "size": 1026,
+      "sha256": "2813714a5b06b29ad0188bc681958e279f0a56c62e6d83cb34556b223b6f396e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/cron-job.conf",
+      "size": 300,
+      "sha256": "c79126f758dc7abdec7f026a8c4eae31978af2ff48c22986328ef595681b7dfe"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/README.md",
+      "size": 284,
+      "sha256": "bc40d9084cda95b2fb489d051897cb0e7478e4c1b4662ba5004da760dd9158fa"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/setup_msforge.log",
+      "size": 311,
+      "sha256": "dc667fa964c310a9f64c59607782d4159dd5ce7514edddcffb7ecad9cce3bd98"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/src/Program.cs",
+      "size": 2700,
+      "sha256": "e51e96cce1e34217eaab901368f5829333bef8deea5c5d398cd2f39fac677f93"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/src/MicrosoftForge.csproj",
+      "size": 522,
+      "sha256": "8088d7fa015e36068e5d35f398c44b991f0e189f2c7bb97c038ed19eed33ebde"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/terraform/main.tf",
+      "size": 580,
+      "sha256": "edf8deba6571438236e04c5a0cc89ef92d6a16129f60ceb3e4d4d6ba73971c1f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/ansible/playbook.yml",
+      "size": 698,
+      "sha256": "f239422663bd95ee1744f24dc5380c0d0ac2ac5304667798b99bad7d983d259a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_microsoft_enterprise_framework/microsoft_enterprise_framework/systemd/microsoftforge.service",
+      "size": 490,
+      "sha256": "1a4a326ce2c5d3b900de38a791dd0f8637eb06ca253404c1cf6d3edcb0f94595"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/setup.sh",
+      "size": 1828,
+      "sha256": "24433a9f8c9915efaa21f5dbe1c2a646eefdc79eeaaed0782c2c112b49b7434f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/Dockerfile",
+      "size": 957,
+      "sha256": "1a3ee060beefc602f0c87d3fa1f4f5e49d0edf841289515f6e744b7a1c899995"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/run_all.sh",
+      "size": 530,
+      "sha256": "c41cbc056c569c86901a769d64dc41dbde7c7c398fadcceb7177def8c3de002a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/Makefile",
+      "size": 825,
+      "sha256": "cd5f8874f96063d6b93aa15dbc9698891451277d5ca29a0e04082ddcc01a7fc0"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/cicd-pipeline.yaml",
+      "size": 1236,
+      "sha256": "437bf5a169df63f06fa653447ac492529dc89e733356ff54bcc3844e1549e053"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/cron-job.conf",
+      "size": 372,
+      "sha256": "041794c3f8cb1a59d37c5eabd973fc0a99e585915ae7197df6c67859ecf6a1a0"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/README.md",
+      "size": 355,
+      "sha256": "8b7b96e995ff19f084eafc5b5c0d239cc6111383dbce033d7beaa98f26c9825c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/setup_amazonforge.log",
+      "size": 1791,
+      "sha256": "30f8274fe2f734dccef270b2f95552e8bcd4f08d8ef33ecaca76c0a6cc896160"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/terraform/main.tf",
+      "size": 565,
+      "sha256": "fa66662e4d3a710a47b06147ede27d5bd0eee71472d8d9ae14a840a52d60472a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/ansible/playbook.yml",
+      "size": 820,
+      "sha256": "7a678ded573b8497afb9022f951df0e527bf51072fa5e03dadbc2d083dc09846"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/systemd/amazonforge.service",
+      "size": 504,
+      "sha256": "4590f8cb9ebe3293a3e96d05fc038891876717b673fe0f07db7f51592c0f0d9a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/src/java_lambda/pom.xml",
+      "size": 764,
+      "sha256": "b45b7ca707c3edfe9798a6a2b22067ababaca5e87cce58fa0f18676a1e81ca1b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/src/python_service/app.py",
+      "size": 555,
+      "sha256": "948fb30a2087c27868e8239ddb338c5fa8e124d8b189b28ff5bf99b10b321c77"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/src/node_tools/s3_list.js",
+      "size": 829,
+      "sha256": "3ee1362a09b1ff15670503aa6f88a95ae38d1ccc07e74e348eac3cd5cd0c4202"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/src/java_lambda/src/main/java/org/devinroyal/amazonforge/LambdaHandler.java",
+      "size": 392,
+      "sha256": "f1aca2cae0ecf07de85405ecd1173029f1df772955ae25eb0c68c9ae1436a496"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_amazon_enterprise_framework/amazon_enterprise_framework/src/java_lambda/src/main/java/org/devinroyal/amazonforge/LambdaHttp.java",
+      "size": 1951,
+      "sha256": "ae48ec07df3c906202fecbe958b1010328dcf30e47c56e8672b811cf45acb68b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/setup.sh",
+      "size": 1262,
+      "sha256": "0cd2592a722366e93dc0d8be799f6584ac97ed524e9c912137a8b75d096918e7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/Dockerfile",
+      "size": 435,
+      "sha256": "46f97d6c1747618eb0418e92c6ba6222d6d53825208613483afc02e6956c0170"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/Makefile",
+      "size": 765,
+      "sha256": "deb70c1a7fa605749a91a0fc72490048b272058701911d59b088985d35ba1934"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/cicd-pipeline.yaml",
+      "size": 1099,
+      "sha256": "5a44516829044868e943e2becda14d81bcf04d10bd4dc7bfe3469d7419e20fc3"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/cron-job.conf",
+      "size": 270,
+      "sha256": "ed55cbf35192b4666b8c605d9c67d1fb6246eec9c01011dfe877b37fbcc8741f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/README.md",
+      "size": 395,
+      "sha256": "547242d97f311e5e0651a8c0162d2b4079fea8aa62835fd22fbfd8156d14b8de"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/setup_appleforge.log",
+      "size": 907,
+      "sha256": "2b50c45cc64cffbd9be3004620410abd702a8b9af20f9361bc7ecd21754c09c3"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/terraform/main.tf",
+      "size": 276,
+      "sha256": "fbed3f6f979277ea9d878437beeda649bdcf9161176e5377c31fda7af4f71563"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/ansible/playbook.yml",
+      "size": 792,
+      "sha256": "0b77ee49a5f7d08bb6e51c47e54d73b2daf7ae77d56b2e5d62ff350093fb7ce5"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/systemd/appleforge.service",
+      "size": 484,
+      "sha256": "3611fcde381c9875cb9f632b971fc7f1d4d7ec8f26ce48f8e9ca5171cfd82ccd"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/src/swift_server/Package.swift",
+      "size": 604,
+      "sha256": "9ef20fb59705ee56aaaf4d5408ec7d119bce8cd7f7f16f0f387a2a4937f70e7b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/src/objc/hello.m",
+      "size": 273,
+      "sha256": "25eaa825d42dc84140e90497c020f6d417e6fe3b717b65fc2e8396f72ea9337a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/src/cpp/tool.cpp",
+      "size": 380,
+      "sha256": "f3200f013c20b0edd7e656454ecf1c99d7e31f49a82a11b7034571b77453d14b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_apple_enterprise_framework/apple_enterprise_framework/src/swift_server/Sources/AppleForgeServer/main.swift",
+      "size": 2115,
+      "sha256": "6451551f0730805e8c09ee583058110dd0d81a35f0e07107cf987c99db752e63"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/setup.sh",
+      "size": 1838,
+      "sha256": "805f5e6becd8b0daf302101cd985aad4cd00f0804cf8d194598c2f7d90b09dda"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/.dockerignore",
+      "size": 77,
+      "sha256": "3f76d4c1b57aa17545d55c72371af6e2f60570a5b9d0511c4b63d1c14d637263"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/cicd-pipeline.yaml",
+      "size": 262,
+      "sha256": "64803da3c458dcd1733982870a0380eb699f258eb77222a864b31be607bb45eb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/LICENSE",
+      "size": 399,
+      "sha256": "d31c626a45fdb5a0120b0cb3c960263d488f26528105c7f50bd9d1d1d24aee99"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/Dockerfile",
+      "size": 230,
+      "sha256": "23ae3a0e31c0c6e1b193e0cb8104e83eb0819fad4b60a1f690ec69fdcf7c7477"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/Makefile",
+      "size": 624,
+      "sha256": "5b8a0b74e4ec4370ada56018a716ed18ff545ab7eefee663056f3980c62efb4a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/README.md",
+      "size": 822,
+      "sha256": "26bb697003a7cc8826fa543e2119992fb66f15e3c77e4b81e5b04bd15322312f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/.gitignore",
+      "size": 84,
+      "sha256": "4f8ef2e648ef94a6e366fe9250ae451312273cce209b128894bfb835b8d0f47a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/cron-job.conf",
+      "size": 127,
+      "sha256": "3cd1e2b4af2188aefc3879174745d322cac80a596c4534b74ba76aa205e5d38c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/pitch-deck.md",
+      "size": 297,
+      "sha256": "4d18b7e7e95f74daa6b7b8c1926bce360a6fefa4ff1ebae4a521f7df81a771f4"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/setup.sh",
+      "size": 1757,
+      "sha256": "2e9c62f3bef7838df58e82e68c3961474c111c224c5ad540e0aab67572f12a52"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/.dockerignore",
+      "size": 77,
+      "sha256": "3f76d4c1b57aa17545d55c72371af6e2f60570a5b9d0511c4b63d1c14d637263"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/cicd-pipeline.yaml",
+      "size": 262,
+      "sha256": "64803da3c458dcd1733982870a0380eb699f258eb77222a864b31be607bb45eb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/LICENSE",
+      "size": 399,
+      "sha256": "d31c626a45fdb5a0120b0cb3c960263d488f26528105c7f50bd9d1d1d24aee99"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/Dockerfile",
+      "size": 230,
+      "sha256": "23ae3a0e31c0c6e1b193e0cb8104e83eb0819fad4b60a1f690ec69fdcf7c7477"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/Makefile",
+      "size": 624,
+      "sha256": "5b8a0b74e4ec4370ada56018a716ed18ff545ab7eefee663056f3980c62efb4a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/README.md",
+      "size": 820,
+      "sha256": "d2dbcb21b0bad2a82b2f6d8cc278d1b9cff9d92ea5a69fdd6d2cd0cd7c2d2dff"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/.gitignore",
+      "size": 84,
+      "sha256": "4f8ef2e648ef94a6e366fe9250ae451312273cce209b128894bfb835b8d0f47a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/cron-job.conf",
+      "size": 127,
+      "sha256": "3cd1e2b4af2188aefc3879174745d322cac80a596c4534b74ba76aa205e5d38c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/pitch-deck.md",
+      "size": 295,
+      "sha256": "e8460132b61cc844805c05ff11242a94fc3b331b676f027d74d3ad08345bb3e7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/deploy_and_run_all.sh",
+      "size": 6043,
+      "sha256": "ed3eb0d3c4d427be1a046ced01d540f08943e55e65ae78a879d652d2f265333f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/Enterprise-Grade Automation Frameworks Deployment.md",
+      "size": 11248,
+      "sha256": "71c975bb7a532ab4428f248170e18f118d0a97b27a1f77c4dbd5971a02c71d45"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/run_all.sh",
+      "size": 3378,
+      "sha256": "a81968aa90de99d2f5a729e526079b8c671cfc37c4687fbe8f5787863a4dc70a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/Copyright \u0393\u00f6\u00bc\u0393\u00ee\u00c9 2025 Devin Benard Royal. All Rights Reserved",
+      "size": 60,
+      "sha256": "958eee4fbc48268408ab5d0ec38b344af929dc6047a2e060b5dbad2b582d0bf4"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/setup.sh",
+      "size": 1858,
+      "sha256": "1d3cf2716362054056856cc9c38b56bcfbd50ec9d53fecf20dbee0733b461429"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/.dockerignore",
+      "size": 77,
+      "sha256": "3f76d4c1b57aa17545d55c72371af6e2f60570a5b9d0511c4b63d1c14d637263"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/cicd-pipeline.yaml",
+      "size": 262,
+      "sha256": "64803da3c458dcd1733982870a0380eb699f258eb77222a864b31be607bb45eb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/LICENSE",
+      "size": 399,
+      "sha256": "d31c626a45fdb5a0120b0cb3c960263d488f26528105c7f50bd9d1d1d24aee99"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/Dockerfile",
+      "size": 230,
+      "sha256": "23ae3a0e31c0c6e1b193e0cb8104e83eb0819fad4b60a1f690ec69fdcf7c7477"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/Makefile",
+      "size": 624,
+      "sha256": "5b8a0b74e4ec4370ada56018a716ed18ff545ab7eefee663056f3980c62efb4a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/README.md",
+      "size": 822,
+      "sha256": "a9b5f8f9f6babc2ca24750da4a911a8028b0a861f6a0c76753198219e5289254"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/.gitignore",
+      "size": 84,
+      "sha256": "4f8ef2e648ef94a6e366fe9250ae451312273cce209b128894bfb835b8d0f47a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/cron-job.conf",
+      "size": 127,
+      "sha256": "3cd1e2b4af2188aefc3879174745d322cac80a596c4534b74ba76aa205e5d38c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/pitch-deck.md",
+      "size": 297,
+      "sha256": "83655041ad3d39a3ec44f0ec15120c529bf6a2aa93e3339df334d4a5841deaa1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package.tgz",
+      "size": 5424,
+      "sha256": "fc68cbcef3f651627b1e02208d62152ca62d4ac68b370fadb4d7530fbf398639"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/Updating",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/Fetching",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/setup.sh",
+      "size": 1819,
+      "sha256": "d79b90a058c3acc2b38d041fb418e11d0fcdbb05c10f21656a3f09ca587fddea"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/.dockerignore",
+      "size": 77,
+      "sha256": "3f76d4c1b57aa17545d55c72371af6e2f60570a5b9d0511c4b63d1c14d637263"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/cicd-pipeline.yaml",
+      "size": 262,
+      "sha256": "64803da3c458dcd1733982870a0380eb699f258eb77222a864b31be607bb45eb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/LICENSE",
+      "size": 399,
+      "sha256": "d31c626a45fdb5a0120b0cb3c960263d488f26528105c7f50bd9d1d1d24aee99"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/Dockerfile",
+      "size": 230,
+      "sha256": "23ae3a0e31c0c6e1b193e0cb8104e83eb0819fad4b60a1f690ec69fdcf7c7477"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/Makefile",
+      "size": 624,
+      "sha256": "5b8a0b74e4ec4370ada56018a716ed18ff545ab7eefee663056f3980c62efb4a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/README.md",
+      "size": 816,
+      "sha256": "2fc05167fcdaae407f4a902d4b10ccfbfc26f3117a14e21467b0ebd14dc28db7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/.gitignore",
+      "size": 84,
+      "sha256": "4f8ef2e648ef94a6e366fe9250ae451312273cce209b128894bfb835b8d0f47a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/cron-job.conf",
+      "size": 127,
+      "sha256": "3cd1e2b4af2188aefc3879174745d322cac80a596c4534b74ba76aa205e5d38c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/pitch-deck.md",
+      "size": 291,
+      "sha256": "c4d25987059cf0f74a158fa46edcb304419233b8936c96651c19eb7451ffbb14"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/k8s_manifests/oracle-deployment.yaml",
+      "size": 541,
+      "sha256": "90052e3c7caffcdfa8366b6e0958f87f5a0dd3d5ba5b7a0c7146ade3e9d81c39"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/k8s_manifests/microsoft-deployment.yaml",
+      "size": 562,
+      "sha256": "1962b86a2997cc5f3ae7a2f0663fe25165e9bbb364c4ff2763ff52e6d9c59687"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/k8s_manifests/google-deployment.yaml",
+      "size": 541,
+      "sha256": "07a3f422d6e1116acca26a8cd32ebcd2ebb7a8a3eeb8a8d6b5a0ef0e574649df"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/k8s_manifests/meta-deployment.yaml",
+      "size": 527,
+      "sha256": "0541d084a5d1fb493a8b2f9f0c1256613d0958b93c096ebdbda47df5bf98749f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/k8s_manifests/ibm-deployment.yaml",
+      "size": 520,
+      "sha256": "1311b5b546fc9a06bbce29573231d78522289880736709bf69241c3dcf7d87ef"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/k8s_manifests/amazon-deployment.yaml",
+      "size": 541,
+      "sha256": "e22e0707e824ca1c6cc0ba59c25c2edd7a3a9896f4e5f7d97644eb7ab3a0cd70"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/k8s_manifests/apple-deployment.yaml",
+      "size": 534,
+      "sha256": "fb476ac28938902fb6c874653f0b8ddfd7e55f50da30762f32b5900bd7b86eeb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/k8s_manifests/openai-deployment.yaml",
+      "size": 541,
+      "sha256": "84532804d2b4cb5901b95b1a21ac3c8d8b2049227b2be12f7d12d353a2ab7530"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/setup.sh",
+      "size": 1806,
+      "sha256": "5bceb43efd1145bda039f6968006b183a39a2dd0dcdc051431c4c22db742bcc5"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/.dockerignore",
+      "size": 77,
+      "sha256": "3f76d4c1b57aa17545d55c72371af6e2f60570a5b9d0511c4b63d1c14d637263"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/cicd-pipeline.yaml",
+      "size": 262,
+      "sha256": "64803da3c458dcd1733982870a0380eb699f258eb77222a864b31be607bb45eb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/LICENSE",
+      "size": 399,
+      "sha256": "d31c626a45fdb5a0120b0cb3c960263d488f26528105c7f50bd9d1d1d24aee99"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/Dockerfile",
+      "size": 230,
+      "sha256": "23ae3a0e31c0c6e1b193e0cb8104e83eb0819fad4b60a1f690ec69fdcf7c7477"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/Makefile",
+      "size": 624,
+      "sha256": "5b8a0b74e4ec4370ada56018a716ed18ff545ab7eefee663056f3980c62efb4a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/README.md",
+      "size": 818,
+      "sha256": "c70bca8359ac3d56586b864e52a94d2c40a7c91cd2cfee470a7640c69edc2c01"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/.gitignore",
+      "size": 84,
+      "sha256": "4f8ef2e648ef94a6e366fe9250ae451312273cce209b128894bfb835b8d0f47a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/cron-job.conf",
+      "size": 127,
+      "sha256": "3cd1e2b4af2188aefc3879174745d322cac80a596c4534b74ba76aa205e5d38c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/pitch-deck.md",
+      "size": 293,
+      "sha256": "9e8e9270fc23c3103ee8a373af735c146f14059da12d79efb985e71b8014997d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/setup.sh",
+      "size": 1841,
+      "sha256": "525de44ea0d82bb790ea874f950dd028dc06fd7088e097e1e1e0bf12ce1e3fa4"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/.dockerignore",
+      "size": 77,
+      "sha256": "3f76d4c1b57aa17545d55c72371af6e2f60570a5b9d0511c4b63d1c14d637263"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/cicd-pipeline.yaml",
+      "size": 262,
+      "sha256": "64803da3c458dcd1733982870a0380eb699f258eb77222a864b31be607bb45eb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/LICENSE",
+      "size": 399,
+      "sha256": "d31c626a45fdb5a0120b0cb3c960263d488f26528105c7f50bd9d1d1d24aee99"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/Dockerfile",
+      "size": 230,
+      "sha256": "23ae3a0e31c0c6e1b193e0cb8104e83eb0819fad4b60a1f690ec69fdcf7c7477"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/Makefile",
+      "size": 624,
+      "sha256": "5b8a0b74e4ec4370ada56018a716ed18ff545ab7eefee663056f3980c62efb4a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/README.md",
+      "size": 828,
+      "sha256": "17d042ebd60a1c627f9101282503c6dfc831624e82b3bd28238f5d3b67b2a1d7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/.gitignore",
+      "size": 84,
+      "sha256": "4f8ef2e648ef94a6e366fe9250ae451312273cce209b128894bfb835b8d0f47a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/cron-job.conf",
+      "size": 127,
+      "sha256": "3cd1e2b4af2188aefc3879174745d322cac80a596c4534b74ba76aa205e5d38c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/pitch-deck.md",
+      "size": 303,
+      "sha256": "fe1e06d82866c1bf1ec6ebe6623fdbf5bb7134dba5862e49ea371b08c03e229a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/setup.sh",
+      "size": 1824,
+      "sha256": "3a806530a7bac5a1ddaf0565c8858d3e816d911dcf9dfe270f6174f6cfbd3dbb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/.dockerignore",
+      "size": 77,
+      "sha256": "3f76d4c1b57aa17545d55c72371af6e2f60570a5b9d0511c4b63d1c14d637263"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/cicd-pipeline.yaml",
+      "size": 262,
+      "sha256": "64803da3c458dcd1733982870a0380eb699f258eb77222a864b31be607bb45eb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/LICENSE",
+      "size": 399,
+      "sha256": "d31c626a45fdb5a0120b0cb3c960263d488f26528105c7f50bd9d1d1d24aee99"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/Dockerfile",
+      "size": 230,
+      "sha256": "23ae3a0e31c0c6e1b193e0cb8104e83eb0819fad4b60a1f690ec69fdcf7c7477"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/Makefile",
+      "size": 624,
+      "sha256": "5b8a0b74e4ec4370ada56018a716ed18ff545ab7eefee663056f3980c62efb4a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/README.md",
+      "size": 822,
+      "sha256": "9bf06ab99f38a505431d907077b5f833df411e8fb18c57e87dd3c2cf1b005117"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/.gitignore",
+      "size": 84,
+      "sha256": "4f8ef2e648ef94a6e366fe9250ae451312273cce209b128894bfb835b8d0f47a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/cron-job.conf",
+      "size": 127,
+      "sha256": "3cd1e2b4af2188aefc3879174745d322cac80a596c4534b74ba76aa205e5d38c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/pitch-deck.md",
+      "size": 297,
+      "sha256": "22c68bff5c04e3653c022a38a63b054379ea559f70d56a35336b9dbc8e5949e1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/setup.sh",
+      "size": 1864,
+      "sha256": "32ef7f1b1eca2b28d46acaf78624fbc82ccd7e39bf83bf6a22c7275a827fd51b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/.dockerignore",
+      "size": 77,
+      "sha256": "3f76d4c1b57aa17545d55c72371af6e2f60570a5b9d0511c4b63d1c14d637263"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/cicd-pipeline.yaml",
+      "size": 262,
+      "sha256": "64803da3c458dcd1733982870a0380eb699f258eb77222a864b31be607bb45eb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/LICENSE",
+      "size": 399,
+      "sha256": "d31c626a45fdb5a0120b0cb3c960263d488f26528105c7f50bd9d1d1d24aee99"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/Dockerfile",
+      "size": 230,
+      "sha256": "23ae3a0e31c0c6e1b193e0cb8104e83eb0819fad4b60a1f690ec69fdcf7c7477"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/Makefile",
+      "size": 624,
+      "sha256": "5b8a0b74e4ec4370ada56018a716ed18ff545ab7eefee663056f3980c62efb4a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/README.md",
+      "size": 822,
+      "sha256": "bcf0d23b863dd330e498b7015458af0762add2a46c6eacd81944c4faaf399c16"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/.gitignore",
+      "size": 84,
+      "sha256": "4f8ef2e648ef94a6e366fe9250ae451312273cce209b128894bfb835b8d0f47a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/cron-job.conf",
+      "size": 127,
+      "sha256": "3cd1e2b4af2188aefc3879174745d322cac80a596c4534b74ba76aa205e5d38c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/pitch-deck.md",
+      "size": 297,
+      "sha256": "8ebed81731f0ce7e01eead64b572c54e66502f34833fcbde3fc4d32ec1db963e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/.gitignore",
+      "size": 804,
+      "sha256": "e517a6e265f66ef92255c02890e1e7a4932db84fcfb88033e3cdaec2996fa0d4"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/.gitmodules",
+      "size": 94,
+      "sha256": "a7d3f7167f0ccb396b72976e3f48c6b11b8c213395cbced12167518c7d32abc3"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/CMakeLists.txt",
+      "size": 5453,
+      "sha256": "93168da65c33bc5901e93bc4e6760a5a37e6a6a51a056cb76f074874400e431d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/LICENSE",
+      "size": 7651,
+      "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/Makefile.am",
+      "size": 72,
+      "sha256": "f08db3f159c381b6ea6205a4c044444bed149c9380d3e49880b0160474b4a8c9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/README.md",
+      "size": 9305,
+      "sha256": "2617d417113b2f168e2e8a0730afe4fcd94d9e93c717b300e1f386a5d42f4be2"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/autogen.sh",
+      "size": 325,
+      "sha256": "595fa3450f002579b670b87323caca3111c18b5e8b878cc6f8f34c0435f7e0bf"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/build.sh",
+      "size": 2044,
+      "sha256": "9cd2ce891ac2a3fee540716d2ccfc8bf9cab4d86aff00b458cd3a38407cb0ecf"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/configure.ac",
+      "size": 3059,
+      "sha256": "669f1593719291ddfa28280f5c22cbf16f3400d2d19ba1b87af903bbc7e2082e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/fix_dep_root.sh",
+      "size": 313,
+      "sha256": "8b9cc2b21f8405df6cc433bc05ca035e5cc1c56f9beb93267cd1404ef459ce46"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/ltmain.sh",
+      "size": 65,
+      "sha256": "c960a2096a3fd0f1934554857b7180cb2a40472e606eb9ca77611f2f945b04ae"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/terraform/main.tf",
+      "size": 103,
+      "sha256": "32b51a437aec3ce785266cd3411599f9e59c90a63198770eac9beb3e4e5c22f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/systemd/service.service",
+      "size": 276,
+      "sha256": "257c5829a53211b65846313ecd28d564abba08d0d8d0c42f0d39cb31a8b2e365"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/ansible/playbook.yml",
+      "size": 157,
+      "sha256": "0b057621fa2932d3f19390f1596eb645e52b6d7ca61e0a7a8b70c14f4258f20b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/src/HelloAmazon.java",
+      "size": 102,
+      "sha256": "216fe51901022aa0192ad667fb49eea8338a1c1f97310d893743f1c70dbd4ace"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/amazon/src/handler.ts",
+      "size": 74,
+      "sha256": "171a2818fc30fdeec0ad4edcae8b9b5e4edee458bddc6720325b27075726bea9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/terraform/main.tf",
+      "size": 103,
+      "sha256": "32b51a437aec3ce785266cd3411599f9e59c90a63198770eac9beb3e4e5c22f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/systemd/service.service",
+      "size": 276,
+      "sha256": "257c5829a53211b65846313ecd28d564abba08d0d8d0c42f0d39cb31a8b2e365"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/ansible/playbook.yml",
+      "size": 157,
+      "sha256": "0b057621fa2932d3f19390f1596eb645e52b6d7ca61e0a7a8b70c14f4258f20b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/apple/src/hello.swift",
+      "size": 20,
+      "sha256": "7b73b0f8d8dfa56b1686aaf06cb71d0f5e7422ab9afec6595017c118c38c9278"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/setup.sh",
+      "size": 3656,
+      "sha256": "c8768f2ba0da0218f317dba3703a14c4d4b03daa9d16b775b1cbcc928c8e3334"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/LICENSE.md",
+      "size": 113,
+      "sha256": "b013172fc54c4de83d61f5e9057590c952803eac2c9a703084d7c856f525356d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/README.md",
+      "size": 380,
+      "sha256": "765c653877a61e7bba360b8d65efd99280f2906de53efb7fbb79797e9ba67750"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/contacts.md",
+      "size": 127,
+      "sha256": "6c960a34da673d61e9cd7b5d39c09aeb97ebeb381e6c125f45df4e1ce769def7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/Technical Explanation.md",
+      "size": 203,
+      "sha256": "6527e04fe1854635b9d1e2aa1cff4048172349c5e42ac7c86d517f916025a6c6"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/pitch-deck.md",
+      "size": 153,
+      "sha256": "1b022deaf71db68f2c339be458bdaaafedff4727c6ea74a554e61455eb5eb0cb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/setup.sh",
+      "size": 4562,
+      "sha256": "94200fedb4f1024eb4755b9afe02e7e4e8c4aebd1a4db400dc00efe25d6113a1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/LICENSE.md",
+      "size": 425,
+      "sha256": "79b3d46f476836d703e0c0aaa74a33ad71ecbe2a92bd45eab4800b31d7739e8b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/README.md",
+      "size": 794,
+      "sha256": "05cac26e4a28997ac519741a92b37f0f441a0a6a82f221311a77cdcb6470fd4e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/contacts.md",
+      "size": 629,
+      "sha256": "56b5191bc29a47832e722afd26f539448194a6fbc3d04849671cfa756ca643b8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/Technical Explanation.md",
+      "size": 635,
+      "sha256": "abcd261f2828c6dcbf2ffc92fb8096367b775fce6a0eb3f6feb414fb5acb49da"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/pitch-deck.md",
+      "size": 519,
+      "sha256": "025fe6fbc989de4c5a2183b9bf1a4b4225a7bc56e3d79f3683fc366b911a7f90"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/setup.sh",
+      "size": 2619,
+      "sha256": "6bcd5ca39e2141752908481760537bbaf053f8f5c985b70e9203ffc8366b11ae"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/LICENSE.md",
+      "size": 185,
+      "sha256": "3c51320556d6ccde3da39fc6775d6ab0ad518409c2a27391edeaa74fda642649"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/README.md",
+      "size": 478,
+      "sha256": "80e652d10f7097e78f80d020834f943021d8dd581564b7682e1360c1ecac12e7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/contacts.md",
+      "size": 486,
+      "sha256": "0a0bc6c4113a288f495eddb136ed90ac364a5f3630955511e5069db2769cc63b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/Technical Explanation.md",
+      "size": 388,
+      "sha256": "a234e86bec2412be7ede52285064ad00f5247bdcdc4c56825d5d334f08ae85e1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/pitch-deck.md",
+      "size": 254,
+      "sha256": "6a77f354097899015f4e1ab5fae0a23de6777eb873836418c8a8a0e1d60b7a23"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/setup.sh",
+      "size": 3153,
+      "sha256": "892d188673cf9592b9cd7fa796516d0e5371ffe87c619d6eff2579f2024d348b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/LICENSE.md",
+      "size": 110,
+      "sha256": "02d6e11701c72d3c2674fd6321412459acf1d5f5dd9f14c1f529191fa1e9c7a5"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/README.md",
+      "size": 385,
+      "sha256": "21444200c391ec6a61eb3869c30c5124b1a4bb8584db58daa5236e05e4b210df"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/contacts.md",
+      "size": 121,
+      "sha256": "8fcadbf2fca2fb7cd41d2897e96bfc101bec75268d4bc96b714665714e2ebddf"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/Technical Explanation.md",
+      "size": 213,
+      "sha256": "5b35b3b7b365ce4533612d1bb741b25ecb239db4e05c89f9458388530b7a0958"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/pitch-deck.md",
+      "size": 149,
+      "sha256": "856c42b86ef805c831301714a7d6db9fdde325b17b9abd3fc7801369425acda9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/setup.sh",
+      "size": 3397,
+      "sha256": "21233f9bd092f21a79bd27b5d5718b7eae4a2366bf2a29d0d130808729f115f9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/LICENSE.md",
+      "size": 110,
+      "sha256": "e1135486190bb2bc1ab126684f2ab0818f65b2cc9a82c955d4a6cfa311b59543"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/README.md",
+      "size": 367,
+      "sha256": "7d3666dc65b722197add7e626791ce9991cbd6fb77d51a46637d797bcedd4736"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/contacts.md",
+      "size": 107,
+      "sha256": "8b582fff243e68d4c603aa63393230aef7920ac822dd63edf4d81c8aabbce0b1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/Technical Explanation.md",
+      "size": 202,
+      "sha256": "290a07e7bd94612ac1fb6b99961950708f22240e093e5d3f0746c56f407b4f4f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/pitch-deck.md",
+      "size": 145,
+      "sha256": "7ddc1ba21f6b033746efab63624c9f1148b34ec1402df1cbf7ba703a53ddfa1d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/setup.sh",
+      "size": 3132,
+      "sha256": "9ac47702d80345da16285550223d3c7fd0ebd536e48ea9a5a39f7495f9c4f391"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/LICENSE.md",
+      "size": 113,
+      "sha256": "e568a60c0126e546b7ae75b8890af1fc26ad2a309570717234fca94646c2ee27"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/README.md",
+      "size": 384,
+      "sha256": "2433c91134f34109159748963d80ba796ba70f4df0ec2aa92ef2acac0fd7540a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/contacts.md",
+      "size": 113,
+      "sha256": "49b46d333681848c5a98cdef92a9245fe70cf7c6c6be3e034bf31fbd1ce0bf2f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/Technical Explanation.md",
+      "size": 187,
+      "sha256": "31ca64d7ce76decdde1c769084b13510aebabf9f6611e1c682071a227baa29ab"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/pitch-deck.md",
+      "size": 147,
+      "sha256": "c635f3001572897d627e1a121f714beca3a7009995544760125a4dc556b848b9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/master_20251028_103951.log",
+      "size": 150,
+      "sha256": "a45c92aaa7d6a39a8be682290af26b5ffa8971d2e82cc3e933bec655f6eeda30"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/summary.md",
+      "size": 729,
+      "sha256": "4ade4618b6836fd5c14626fb1939319026498d9387dfb70788248534dda92a0d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/master_20251028_104453.log",
+      "size": 72,
+      "sha256": "2c3be8b326667f8f4736f206d0be7c234011fdddf9d8a542e73b1e6d93e2990b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/master_20251028_104308.log",
+      "size": 72,
+      "sha256": "2c3be8b326667f8f4736f206d0be7c234011fdddf9d8a542e73b1e6d93e2990b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/master_20251028_103511.log",
+      "size": 116,
+      "sha256": "b38a79a37b4d3bd02a363fcb30fc52ca7d073cc2bbe4a46e79ae367c71b08c13"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/master_20251028_104121.log",
+      "size": 150,
+      "sha256": "db90320d6617dc5f7b6d8801068008bd87a6d2c757766eee200a8b2471397172"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/master_20251028_103841.log",
+      "size": 150,
+      "sha256": "cdde78021af18236b6401906dee7860be9823626c3508c566c61cc351f7afa08"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/master_20251028_105124.log",
+      "size": 858,
+      "sha256": "51d51877f679ceeeace37ac506ad12f41431e77042ef6f5b581afd8c78f4d815"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/master_20251028_103352.log",
+      "size": 116,
+      "sha256": "b38a79a37b4d3bd02a363fcb30fc52ca7d073cc2bbe4a46e79ae367c71b08c13"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/setup.sh",
+      "size": 3387,
+      "sha256": "8cdef78890824bf1953f1baf92b951bff1a574ecfe1d41f3ed10e0f0757e734b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/LICENSE.md",
+      "size": 111,
+      "sha256": "e5d3106b64ad3aa97bd13ba8a6fdcf88df3303228f8944a52183a3246afc1300"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/README.md",
+      "size": 386,
+      "sha256": "28d72b24e2bbb4a3ce44845d3b8311302359b9a87996ac035cdeb1348162ca77"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/contacts.md",
+      "size": 118,
+      "sha256": "4790b09d5a12c83f9552129205cbd5fae30307a3b97cc6c2f757f953897d65e6"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/Technical Explanation.md",
+      "size": 180,
+      "sha256": "66fc7bc595b727fc8ebe1863e29a13fa95f9e6a30f4447209759be419e3a6550"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/pitch-deck.md",
+      "size": 151,
+      "sha256": "a79bd380ab3dfc7155bda004b89ff7e98bf9a3b9d2a0cc6b699442c43856809b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/setup.sh",
+      "size": 3265,
+      "sha256": "8c6844173e81f0273ae31a538f338a061fc26a2b5d4a312e3159d7228dbb3375"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/LICENSE.md",
+      "size": 115,
+      "sha256": "af8f14af0188ec3a2bb42151e75541b8cc74e612189da320fe821a4130d8162a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/README.md",
+      "size": 374,
+      "sha256": "6b8c51329d2e1d445a05a6f50bf314a5730bdd61d4e824755ed2f9ad235c35a9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/contacts.md",
+      "size": 465,
+      "sha256": "b940b4c6f825585be7f2fcea7ba8310c7a0dcb37db7a019ade55435f514b5747"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/Technical Explanation.md",
+      "size": 314,
+      "sha256": "f87be26001ba728f86f633ef714d7b9e93da566a2e64c498b80c5bc599c22e44"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/pitch-deck.md",
+      "size": 145,
+      "sha256": "16e2d5f2b426e3652c2e23b98aeb0159672a807b107adbc07763e7deac463b70"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/ecs-task.json",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/systemd/lambdaloom.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/db/schema.ddl",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/src/handler.rs",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/lambdaloom/generated/src/index.js",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/k8s-deployment.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/systemd/service.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/db/schema.sql",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/oracleforge/generated/src/HelloOracle.java",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/azure-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/systemd/service.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/db/powershell-script.ps1",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/azureweave/generated/src/HelloAzure.cs",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/graphql-schema.graphql",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/azure-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/k8s-deployment.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/systemd/gobazel.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/systemd/service.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/systemd/hackpulse.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/ml/model.pt",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/ml/model.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/db/powershell-script.ps1",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/src/index.hack",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/src/HelloAzure.cs",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/hackpulse/generated/src/main.go",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/openshift-route.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/systemd/watsonweft.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/ai/watson-call.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/src/hello.cbl",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/watsonweft/generated/src/HelloWatson.java",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/xcodebuild.sh",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/metal/shader.metal",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/systemd/swiftsculpt.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/swiftsculpt/generated/src/App.swift",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/lambdaloom/setup.sh",
+      "size": 709,
+      "sha256": "f74713ab5a13382fb3fb54772ed57f2aea6159b45dd9e2b12da5b69aa0422756"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/oracleforge/setup.sh",
+      "size": 634,
+      "sha256": "7f830ea80ee9baa55f1a7f0e27e306610f6a0156fe7de7548d9853c06e68be2b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/azureweave/setup.sh",
+      "size": 746,
+      "sha256": "0a2d6390155e2b6180bf3eca09966aaa852d7e7910468897721cfeb3a856319c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/hackpulse/setup.sh",
+      "size": 579,
+      "sha256": "38e9f1a45b0609383cf45a9c9301cc5caa48e94d5c6b0ee337e2056d30684780"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/watsonweft/setup.sh",
+      "size": 627,
+      "sha256": "9d7a0c4c720b2ad16f375cbb008d2782f11044fb0ff2364847515788eb26716d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/swiftsculpt/setup.sh",
+      "size": 517,
+      "sha256": "9f4fd1d0e62d234ceb6ced143c0ef5da1c2c46b0482cd8b1060a6c5e737d34bb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/jaxnexus/setup.sh",
+      "size": 510,
+      "sha256": "9d8866e24b85d11db4a2a905129b5fe629627da1189be39caeba50537f59cedb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/gobazelforge/setup.sh",
+      "size": 552,
+      "sha256": "26fd15e0a29261de2eec866e00d1a27792d6d58e8fd69c0b94aed29303f4b1b4"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/lambdaloom/logs/setup_20251028_105939.log",
+      "size": 85,
+      "sha256": "02e37e43936e441b8f438c32d326b303e82d6da59547502a71249a8fb196b77e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/lambdaloom/generated/src/Cargo.toml",
+      "size": 112,
+      "sha256": "e4da101e51de2767fe6cd653fa2f5b4b3abc1a009a1179e1e5d4fdc793a52745"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/lambdaloom/generated/src/Cargo.lock",
+      "size": 154,
+      "sha256": "0f57fb1a09bdf04b7c6a3add8e01c848742a001a6ea35cc170a38bc6092a8b83"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/lambdaloom/generated/src/main.rs",
+      "size": 116,
+      "sha256": "ce8629f5478a32c0635ce336a44929f7ebebbf38c9ab7ddd31a5b2e385918721"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/oracleforge/logs/setup_20251028_105132.log",
+      "size": 497,
+      "sha256": "13cd81951d80b4b2b362b690f1899c7a5680cb65d96203fce8de270a1858b9be"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/oracleforge/logs/setup_20251028_104316.log",
+      "size": 275,
+      "sha256": "c47bf9f3b70358ce4db91eca4f1550cc971c35dacc5f0399d06475b3d02c9889"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/oracleforge/logs/setup_20251028_104507.log",
+      "size": 468,
+      "sha256": "15eecce0a0c39a1a0ab4a321bd44ad0360e5470e1a8dcd7b7b4d036a8dfa78cb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/oracleforge/generated/src/HelloOracle.java",
+      "size": 197,
+      "sha256": "061b60b60674bb4ba189a6bf4b2658dab7419439385f45f60f7c89a77f7c6f26"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/oracleforge/generated/src/HelloOracle.class",
+      "size": 433,
+      "sha256": "31cc519545196da98aee3d87dff451032270d549cda1c57306f8b1c3c0de9cc0"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/azureweave/logs/setup_20251028_105546.log",
+      "size": 363,
+      "sha256": "0af14507a2f397efe07c51865fee82f7bf8b613ab6581d55e3d8d3c583268919"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/azureweave/generated/src/HelloAzure.csproj",
+      "size": 148,
+      "sha256": "0cac0e8649a8eb1c8b66497c0f50d3013533882bb7983afabdb4729deac903f4"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/azureweave/generated/src/Program.cs",
+      "size": 107,
+      "sha256": "a515b4d35013a8f406ee750da9bf0b0036b6151b62589a65fb266fea17452fae"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/hackpulse/logs/setup_20251028_105756.log",
+      "size": 237,
+      "sha256": "eda5f7677742de68e9fbc09cd9f082170e01a6fa7fd8c8332992bc930f0c87f3"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/hackpulse/generated/src/index.hack",
+      "size": 160,
+      "sha256": "8cd88152480da2e15efe355bcb3777a230f5c820ff33592c8b53ebd07f48ae45"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/watsonweft/logs/setup_20251028_105851.log",
+      "size": 88,
+      "sha256": "ec05a53b13545eeda568f9b70490ffe799d04043d317feee3cf2de9d7bb94e9c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/watsonweft/generated/src/HelloWatson.java",
+      "size": 196,
+      "sha256": "7e10f1d0ff7aec334a9a850ab82f16ea25ebfd364204929c964dcd1330f83b95"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/watsonweft/generated/src/HelloWatson.class",
+      "size": 432,
+      "sha256": "e4689cb5a7dd69b40c5fe0c66087ebb5bdd6bda9ed3d6aa15d001b5b40d9f6a3"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/swiftsculpt/logs/setup_20251028_110028.log",
+      "size": 448,
+      "sha256": "17277c45b4c5416953977045c82c208a6f883d6aae0a4a6683665f049de787d6"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/swiftsculpt/generated/src/App.swift",
+      "size": 95,
+      "sha256": "946917b4cd2f3bd6ecc9aa716802cc4aaac04159dc729b2249aea8b119a52701"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/jaxnexus/logs/setup_20251028_110329.log",
+      "size": 92,
+      "sha256": "142284f04f874c73c28de23c82f2d7733b06264caa8ff6914db4da67597eda9b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/jaxnexus/generated/src/train.py",
+      "size": 83,
+      "sha256": "8406a205ce2cc73f635764a20529c932115af8dacd6e76c00aba9611e8ee324f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/gobazelforge/logs/setup_20251028_105645.log",
+      "size": 83,
+      "sha256": "f4fe5ee8c64862c3f7dcdde587af9c6ea082e127d3b0823ce28b02a5b26d73c2"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/all_frameworks/gobazelforge/generated/src/main.go",
+      "size": 144,
+      "sha256": "da5641e6e7cbbc51b79c1237f530e6813808f8338e5e9f084903db22afa13c7d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/grpc.proto",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/systemd/jaxnexus.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/api/service.grpc",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/jaxnexus/generated/src/train.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/cicd-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/ansible-playbook.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/Dockerfile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/Makefile",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/azure-pipeline.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/cron-job.conf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/k8s-deployment.yaml",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/terraform/main.tf",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/systemd/gobazel.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/systemd/service.service",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/ml/model.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/db/powershell-script.ps1",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/src/HelloAzure.cs",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/get_paid/gobazelforge/generated/src/main.go",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/terraform/main.tf",
+      "size": 103,
+      "sha256": "32b51a437aec3ce785266cd3411599f9e59c90a63198770eac9beb3e4e5c22f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/systemd/service.service",
+      "size": 276,
+      "sha256": "257c5829a53211b65846313ecd28d564abba08d0d8d0c42f0d39cb31a8b2e365"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/ansible/playbook.yml",
+      "size": 157,
+      "sha256": "0b057621fa2932d3f19390f1596eb645e52b6d7ca61e0a7a8b70c14f4258f20b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/src/main.py",
+      "size": 21,
+      "sha256": "46ed6edd8591cb5434884a8fd4f3caf510b16af2ce476eb4e8650acfc7be0a2e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/src/main.go",
+      "size": 68,
+      "sha256": "1b230af2b1c50f01211f2ec30d1314b89ed60aa8e9d973d025ebfa6fc6798d86"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/logs/setup_20251028_125316.log",
+      "size": 2739,
+      "sha256": "71edb13f5dd83a93e74f30cfb593b8f3e0facde3d23e682a11e8a8275aa04921"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/logs/setup_20251028_125854.log",
+      "size": 1022,
+      "sha256": "6a392004550b92f5a209da1b1dcc3cd3634a8b5938270ac634880d9d70bf3289"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/logs/setup_20251028_130326.log",
+      "size": 1048,
+      "sha256": "7b38a6c45490b446e6c7fcc28bdb599b902837aa7518546541cbeb42ff6e5729"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/logs/setup_20251028_131019.log",
+      "size": 1380,
+      "sha256": "0078ae30050d0c2c59d3655a59f73e6ae7a0d4d4c60053f23cbf1be633a98f53"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/logs/setup_20251028_131728.log",
+      "size": 970,
+      "sha256": "b2ed5d86536cf3aeac43c30b9c000fbe7a20190683ad36ded2ec321ba2898a1e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/generated/.keep",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/generated/env.meta",
+      "size": 98,
+      "sha256": "43f127affa919902dd85d1364bdf3018bf24b15031783f084a641c05a7da7eed"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/cicd-pipeline.yaml",
+      "size": 262,
+      "sha256": "64803da3c458dcd1733982870a0380eb699f258eb77222a864b31be607bb45eb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/cron-job.conf",
+      "size": 127,
+      "sha256": "3cd1e2b4af2188aefc3879174745d322cac80a596c4534b74ba76aa205e5d38c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/Dockerfile",
+      "size": 230,
+      "sha256": "23ae3a0e31c0c6e1b193e0cb8104e83eb0819fad4b60a1f690ec69fdcf7c7477"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/LICENSE",
+      "size": 399,
+      "sha256": "d31c626a45fdb5a0120b0cb3c960263d488f26528105c7f50bd9d1d1d24aee99"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/Makefile",
+      "size": 624,
+      "sha256": "5b8a0b74e4ec4370ada56018a716ed18ff545ab7eefee663056f3980c62efb4a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/pitch-deck.md",
+      "size": 297,
+      "sha256": "83655041ad3d39a3ec44f0ec15120c529bf6a2aa93e3339df334d4a5841deaa1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/README.md",
+      "size": 822,
+      "sha256": "a9b5f8f9f6babc2ca24750da4a911a8028b0a861f6a0c76753198219e5289254"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/setup.sh",
+      "size": 1844,
+      "sha256": "04f4536b5a2fcf38c62162d7d460282a34910d551fd7317a0ef2cb8179b7d554"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/ansible/playbook.yml",
+      "size": 157,
+      "sha256": "0b057621fa2932d3f19390f1596eb645e52b6d7ca61e0a7a8b70c14f4258f20b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/generated/.keep",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/generated/env.meta",
+      "size": 98,
+      "sha256": "43f127affa919902dd85d1364bdf3018bf24b15031783f084a641c05a7da7eed"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/logs/setup_20251028_125316.log",
+      "size": 2739,
+      "sha256": "71edb13f5dd83a93e74f30cfb593b8f3e0facde3d23e682a11e8a8275aa04921"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/src/main.py",
+      "size": 21,
+      "sha256": "46ed6edd8591cb5434884a8fd4f3caf510b16af2ce476eb4e8650acfc7be0a2e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/src/main.go",
+      "size": 68,
+      "sha256": "1b230af2b1c50f01211f2ec30d1314b89ed60aa8e9d973d025ebfa6fc6798d86"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/systemd/service.service",
+      "size": 276,
+      "sha256": "257c5829a53211b65846313ecd28d564abba08d0d8d0c42f0d39cb31a8b2e365"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/google/package/terraform/main.tf",
+      "size": 103,
+      "sha256": "32b51a437aec3ce785266cd3411599f9e59c90a63198770eac9beb3e4e5c22f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/terraform/main.tf",
+      "size": 103,
+      "sha256": "32b51a437aec3ce785266cd3411599f9e59c90a63198770eac9beb3e4e5c22f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/systemd/service.service",
+      "size": 276,
+      "sha256": "257c5829a53211b65846313ecd28d564abba08d0d8d0c42f0d39cb31a8b2e365"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/ansible/playbook.yml",
+      "size": 157,
+      "sha256": "0b057621fa2932d3f19390f1596eb645e52b6d7ca61e0a7a8b70c14f4258f20b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/src/hello.cbl",
+      "size": 94,
+      "sha256": "251b309429770f6d0dbcd47277aa9044a876c5cf552f2cc25fcf76654cf242c1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/ibm/src/HelloWatson.java",
+      "size": 106,
+      "sha256": "116aa0d76a4f3863aa915230408a5b55be168c4e982cb4c99f450e4c17d262dc"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/terraform/main.tf",
+      "size": 103,
+      "sha256": "32b51a437aec3ce785266cd3411599f9e59c90a63198770eac9beb3e4e5c22f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/systemd/service.service",
+      "size": 276,
+      "sha256": "257c5829a53211b65846313ecd28d564abba08d0d8d0c42f0d39cb31a8b2e365"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/ansible/playbook.yml",
+      "size": 157,
+      "sha256": "0b057621fa2932d3f19390f1596eb645e52b6d7ca61e0a7a8b70c14f4258f20b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/src/hello.py",
+      "size": 19,
+      "sha256": "2c37805850593bf2c47d0bc85527a0f3bd565089e0599e10fa8e6f8c63279e82"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/meta/src/schema.graphql",
+      "size": 28,
+      "sha256": "94f327bbff58c40247c85a8e0691dcaf26b906285e7f5c031b3ee229c89fe676"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/terraform/main.tf",
+      "size": 103,
+      "sha256": "32b51a437aec3ce785266cd3411599f9e59c90a63198770eac9beb3e4e5c22f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/systemd/service.service",
+      "size": 276,
+      "sha256": "257c5829a53211b65846313ecd28d564abba08d0d8d0c42f0d39cb31a8b2e365"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/ansible/playbook.yml",
+      "size": 157,
+      "sha256": "0b057621fa2932d3f19390f1596eb645e52b6d7ca61e0a7a8b70c14f4258f20b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/src/script.ps1",
+      "size": 30,
+      "sha256": "a72928cd5c088f249a7482769a795148a054d222fb64ca61276ac8f755082e87"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/microsoft/src/Program.cs",
+      "size": 90,
+      "sha256": "38d6b82531e8b64611c8b2dbb6c6544c2b672d3a71f493feb2880ee2e1f05b42"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/terraform/main.tf",
+      "size": 103,
+      "sha256": "32b51a437aec3ce785266cd3411599f9e59c90a63198770eac9beb3e4e5c22f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/systemd/service.service",
+      "size": 276,
+      "sha256": "257c5829a53211b65846313ecd28d564abba08d0d8d0c42f0d39cb31a8b2e365"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/ansible/playbook.yml",
+      "size": 157,
+      "sha256": "0b057621fa2932d3f19390f1596eb645e52b6d7ca61e0a7a8b70c14f4258f20b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/openai/src/hello.py",
+      "size": 21,
+      "sha256": "ac42ef09662a8f03ac3657bd9030966f3e253ac1bf1a083e4e6d7c062ce1fbcd"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/terraform/main.tf",
+      "size": 103,
+      "sha256": "32b51a437aec3ce785266cd3411599f9e59c90a63198770eac9beb3e4e5c22f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/systemd/service.service",
+      "size": 276,
+      "sha256": "257c5829a53211b65846313ecd28d564abba08d0d8d0c42f0d39cb31a8b2e365"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/ansible/playbook.yml",
+      "size": 157,
+      "sha256": "0b057621fa2932d3f19390f1596eb645e52b6d7ca61e0a7a8b70c14f4258f20b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/src/hello.sql",
+      "size": 44,
+      "sha256": "e9b7184f2001f9aa8b730b61390e51dabcd27f9779e893e0360c63a5b190c25f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/oracle/src/HelloOracle.java",
+      "size": 102,
+      "sha256": "726808d9d48a10e27cdd97aa6ca88b4b10540c324d290ac098a314326f08875c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/external/CMakeLists.txt",
+      "size": 3691,
+      "sha256": "6cdc8e5d9130767ec4e76a078639524e56131510402aa77b06fecac827341f5d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker.xcodeproj/project.pbxproj",
+      "size": 16481,
+      "sha256": "9b928a0a1edb4d6313746702aa9714bf1d49f159373dd60f2bf9f08bea403f1e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/Makefile.am",
+      "size": 954,
+      "sha256": "fa73fc0c7763a8eee95af1b940a0fa163eadb4216c6094067eb2584e83641159"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/all.h",
+      "size": 456,
+      "sha256": "85a5e5e31787d8c5f6f0c1af7695be8c72454336e68df70f0cd9cd7f19f7c122"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/common.c",
+      "size": 6101,
+      "sha256": "00955cd4214565eff3b2453434ebea7310a5034b7ed059d09140584fb2de4644"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/common.h",
+      "size": 2412,
+      "sha256": "99ac0e779f51d3582cf081d04b9a284fb52c466fe748ae3a1a0b49868137c033"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/debug.h",
+      "size": 844,
+      "sha256": "1b4cb953642ac5387b34faa0824f01b68121241d3fbd315dbd251d2d716d84f2"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/download.c",
+      "size": 1021,
+      "sha256": "14fbeae86052031bfc218a1dab933af357717c0bf5a4f8833b2223aaac7747ca"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/download.h",
+      "size": 290,
+      "sha256": "62feac8889f8fedb296b761050c64455a1a0371194719c8684fd900eb2024986"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/endianness.h",
+      "size": 2121,
+      "sha256": "99216dce43334bac124534bc7e7dfdabddab5351725d838849ab76ba8770da15"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/main.c",
+      "size": 24545,
+      "sha256": "9b1f09dd56361b31a3c62b470f28f9a8bfc63ade700be74dc64e804114588e62"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/tsschecker.c",
+      "size": 90141,
+      "sha256": "98314928b3f6a14defdded21f9a0f107a76984869d95da526f5a774e01a8fc35"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker/tsschecker.h",
+      "size": 4523,
+      "sha256": "942f32d7c9b696b46635082c2ea846b23e52c2c3a2a7de36b9b50d5e133d1122"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/m4/libtool.m4",
+      "size": 56,
+      "sha256": "ff605b559c07828095fe0aedbf92f1f7ba95d9b1f29f065630c6601af75a143e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/m4/ltoptions.m4",
+      "size": 58,
+      "sha256": "78c09a6db52189ed6dfab6768378be4cef28c244b900c9e902ff46067003edfe"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/m4/ltsugar.m4",
+      "size": 56,
+      "sha256": "fdb164f342c62ed844b5fec192754af78bcec2556e26429fe84040e3fff063fd"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/m4/ltversion.m4",
+      "size": 58,
+      "sha256": "acd8536555f7b0726cc924feb867181c3c56958b6fca5b7fb95e2a6d4f618459"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/m4/lt~obsolete.m4",
+      "size": 60,
+      "sha256": "07767948ffb48e283b9472d7ecb78c9f29d18c638104e0efbcb43fb919ff4bdc"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/limd-build/limd-build-macos.sh",
+      "size": 37097,
+      "sha256": "c985256f69bfe761690f1998fddb64df20a18fffd936217570ea71535a241c9a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/.github/workflows/build_release.yml",
+      "size": 15333,
+      "sha256": "014c7d5ad20eef3f052332eb0bd1f342ef3ec94bfae38a05abb47bdd1befbae5"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "size": 155,
+      "sha256": "8a4b553b131969febbe1cb9f2825279f4eace15b045e66dc9f5f49a8c1a5ea01"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist",
+      "size": 238,
+      "sha256": "dfa0f9bb85b95ccba9c6811adadf8cb407fb5d52088e89db83ebc308ec448542"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker.xcodeproj/xcuserdata/s0uthwest.xcuserdatad/xcschemes/xcschememanagement.plist",
+      "size": 345,
+      "sha256": "7d5c969985c59862294f395851944f70cc241f419ebd0e69bc2db936926713ef"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker.xcodeproj/xcuserdata/tihmstar.xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist",
+      "size": 53538,
+      "sha256": "fee2d41e0a52d9351d9abeacd960bedf16997b7b6f897859a3f6783540940cda"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker.xcodeproj/xcuserdata/tihmstar.xcuserdatad/xcschemes/tsschecker.xcscheme",
+      "size": 3682,
+      "sha256": "d06619d183589507648ba364c6363a9d435ba0f0459ac7751aa4ededaf67acd6"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_enterprise_automation/tsschecker/tsschecker.xcodeproj/xcuserdata/tihmstar.xcuserdatad/xcschemes/xcschememanagement.plist",
+      "size": 482,
+      "sha256": "1ee9f11886ef0a8b1f6cefeeef3945d675ac0b54fd85f9d9f8b44ac26e6e7d0f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/setup.sh",
+      "size": 1590,
+      "sha256": "b9ab630bb7d1612f5aed1eaca59f234d7a5a1ad7fc36af8bf8ebcb87d6e349f7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/Dockerfile",
+      "size": 937,
+      "sha256": "93d6e44e01890cb072101c32d3ea4e84ca51c93c34e285bc0a615873327afaa2"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/run_all.sh",
+      "size": 416,
+      "sha256": "d47c509abb0ea2653bd969f480e6ae464588ca83eaaf0a8dfaeeff28c1f1822a"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/Makefile",
+      "size": 861,
+      "sha256": "7bb5911fa437a9d36ed1084af0953ed72e3f5cfdf6a057cf058cc898323147af"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/cicd-pipeline.yaml",
+      "size": 1203,
+      "sha256": "fff515ff78f4b828cf5efc1017217d75433a7a690799008e551e56efc6112e41"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/cron-job.conf",
+      "size": 370,
+      "sha256": "7588096be9a7e9d5de137f1351b32ed4c94984515bfbec632d613f69de084b17"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/README.md",
+      "size": 358,
+      "sha256": "e5d7e34c4e88f5bcee5bf7cea818a9a85c611383bd74d4da082b786b9a946eee"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/setup_googleforge.log",
+      "size": 185,
+      "sha256": "cd284f0bdef1e8e1d0c70846e593c946dfd46d26362aa4004b8e3dcd4ba8c881"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/terraform/main.tf",
+      "size": 530,
+      "sha256": "ced115905748e25d54d2c3c01f980b1d34787c69e94fcd90d3ea670406c5aee7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/ansible/playbook.yml",
+      "size": 811,
+      "sha256": "e25085429021697866eed445c270f68b78d5567919eb0e96742db3deeafd86d1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/systemd/googleforge.service",
+      "size": 492,
+      "sha256": "a5bf1882358bd7ad6744cdf9051147906b296131c96ae1365125287396c4908d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/src/go_service/main.go",
+      "size": 654,
+      "sha256": "ca83d2965819c7fc8d2650d41c7a36ad4f3d3f0d3b285b71945096a4936f5cdf"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/src/python_api/app.py",
+      "size": 341,
+      "sha256": "7972d3904ea5638452957cb1526175602b56f5937cac626a18ad5c94615de2c7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_google_enterprise_framework/google_enterprise_framework/src/node_firebase/index.js",
+      "size": 370,
+      "sha256": "41e5fa7eb7d22a48dcf4d1f6ffe20aeaa094d4fd35ebb94ebc20b5b4facd2358"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_ibm_enterprise_framework/ibm_enterprise_framework/setup.sh",
+      "size": 1763,
+      "sha256": "82e51297797ce4695ced2758c82c7f71c91195ff1d246db6900c75c0ae837f39"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_ibm_enterprise_framework/ibm_enterprise_framework/Dockerfile",
+      "size": 924,
+      "sha256": "0480d2f01905b28c0376686a546e93e28fecb115a95acca8340625a62bf9372d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_ibm_enterprise_framework/ibm_enterprise_framework/run_all.sh",
+      "size": 528,
+      "sha256": "5385da8cc55add47bca255ccb7a1e7aeef462d1baf2e5a7df639ffba74655939"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_ibm_enterprise_framework/ibm_enterprise_framework/Makefile",
+      "size": 819,
+      "sha256": "2acee18ea7950d67f54e3cd99fef3cbe0fbbcead0bbf43fd2b1749a2ad4d135d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_ibm_enterprise_framework/ibm_enterprise_framework/cicd-pipeline.yaml",
+      "size": 1200,
+      "sha256": "c865edd4add2f9951d45834e831e7ec7ece907845c51ba1287eb06731c77a6cc"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_ibm_enterprise_framework/ibm_enterprise_framework/cron-job.conf",
+      "size": 332,
+      "sha256": "ebdb14bab6dc5cbd729ca8127cd68e48815ddca7130531f71260cf27c2fa1dd8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_ibm_enterprise_framework/ibm_enterprise_framework/setup_ibmforge.log",
+      "size": 2376,
+      "sha256": "5a7fa621ebb487ba37195eb63effac588461c44d9f4680fc9c23661129db968f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_ibm_enterprise_framework/ibm_enterprise_framework/terraform/main.tf",
+      "size": 443,
+      "sha256": "a9b5720904f3b3cc95a2705b2ed828ce4db4c2ac547afa8aa206a0405b0f4e95"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_ibm_enterprise_framework/ibm_enterprise_framework/ansible/playbook.yml",
+      "size": 720,
+      "sha256": "5e76473d13c058fee090c36518f74642307a4b73311f477c108ebe892c4cc494"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/setup.sh",
+      "size": 2092,
+      "sha256": "5f10bb450a7d1c33804ea3ddc2a892462b7ac69943c67227c128432ef8bae05d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/Dockerfile",
+      "size": 983,
+      "sha256": "7a4efea474d282e959578c499b315056dc449c4ba0859f3299ff27d06e2c5dff"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/run_all.sh",
+      "size": 551,
+      "sha256": "3671d5be4cb6fb4e9610a8fe83b8b842611bbebb21ad26a0b41c2c0fd807b185"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/Makefile",
+      "size": 854,
+      "sha256": "09f118888da6155b30242beaa354797ab8acee3b14f30db4481c3e54e5432761"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/cicd-pipeline.yaml",
+      "size": 1180,
+      "sha256": "ba8f21818ca7dca1df4d229a1911a668fd06efb8f6cd4e2c69abd5187634266c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/cron-job.conf",
+      "size": 425,
+      "sha256": "deaaa27fab597bb02bd36bb06401faef3d142bf7a19ba2a5d5b23730319625fb"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/README.md",
+      "size": 613,
+      "sha256": "ffc2caaad9308ad8fae22c758711e6914e018efc97cbfd5d7b55f543f2666dc1"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/setup_meta.log",
+      "size": 4192,
+      "sha256": "abf96bc4125fb6ac9c6ab6ba736805c37eb85d93dadfeec757e5c0de6baf9f8f"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/web/index.html",
+      "size": 805,
+      "sha256": "fe17199086d5265cca55e8a622ff512af53cd72b9615834d45a2d2e2db2e68f7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/terraform/main.tf",
+      "size": 440,
+      "sha256": "5c61cedfd7cc25d4dbc9da107799afdfe761829b4f6fb17a524e6688ef9b4ffc"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/ansible/playbook.yml",
+      "size": 698,
+      "sha256": "5f80741779c499fa00a9848ad6aeaa83c5a33c44fea1b002f12a846f7ab26b84"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/systemd/metaforge.service",
+      "size": 506,
+      "sha256": "942195ea9b2e91f6963b808deaedda393e242ae03359c86a43df7a66aa662e96"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/systemd/run_container.sh",
+      "size": 239,
+      "sha256": "56886c9619e5b90efe6cc958dacbe3ef4efd85c0c1428d3e8ff54e509b778c20"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/src/python_app/app.py",
+      "size": 695,
+      "sha256": "2dd1b6ce72dddf13a0c6334be07a5deec1c8459e847a2bd87e02d7352a7d2860"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/src/graphql_api/server.js",
+      "size": 683,
+      "sha256": "b31ada22337eb6f548a7d16f114b8bc4d4e8fc6f206befaa1c0355a66147d8a3"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/src/graphql_api/package.json",
+      "size": 362,
+      "sha256": "3c3a9c023514538113784335e92e1ebc6d0f28b37944ead62d721a7e2d4aaa8b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/src/graphql_api/package-lock.json",
+      "size": 77692,
+      "sha256": "b2946cd2627492145b7f32860870496f9110bc03731911398f79b2abc324d1d7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/src/cpp/telemetry.cpp",
+      "size": 384,
+      "sha256": "2c289bfdecaa3490338c4e18121b2614e4d501b6e997cc85ea697b89d437b3b8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/src/cpp/metaforge_telemetry",
+      "size": 10584,
+      "sha256": "30ebf7688e05a1d839a13717c4e88e215802377a81023e9199f9a6019ec4a0f8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_meta_enterprise_framework/meta_enterprise_framework/src/hack/hello.hack",
+      "size": 224,
+      "sha256": "8a338de65762af70b3b6630e936e7160db7e694e81a0f83c79ed37821f596672"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/setup.sh",
+      "size": 2080,
+      "sha256": "e51e91e005d3129c05e29aeb609ae2e206717091d57cfcf6524a2ee67b8a96ff"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/Dockerfile",
+      "size": 1012,
+      "sha256": "13de09de55382919606e39dc348f7af40a7749ed84b554a0d9e4ea4c9b731d0e"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/run_all.sh",
+      "size": 438,
+      "sha256": "199da759cfdead6969efdc6d78e828fcab63ab544b83d16939fc80e6bac77079"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/Makefile",
+      "size": 814,
+      "sha256": "76dd6727ee2d2e0323eae75d2837021357b778bc90a52bd6adb42be8033623df"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/cicd-pipeline.yaml",
+      "size": 1150,
+      "sha256": "d22fb27289898d00d680eba832ae93ab52d20e53063471acd6641988991ee133"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/cron-job.conf",
+      "size": 390,
+      "sha256": "5b338c4e457354ea16982011404a01af39fb3b776fedfab19dba3ba2ecb77368"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/README.md",
+      "size": 368,
+      "sha256": "207c329a0e77869269e85001f1c0bbe72ea6e7ae402a9f3d94c19cfcf579043b"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/terraform/main.tf",
+      "size": 351,
+      "sha256": "2eb45f9871d8bfc943304dde15c55d64d54aef6948faee2f49ed518bf668e5de"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/ansible/playbook.yml",
+      "size": 822,
+      "sha256": "e270a90f5c1b1bfe6494055903c9be456da40b695972628b6157b09890cc8291"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/systemd/openaiforge.service",
+      "size": 504,
+      "sha256": "a8d4e701ae4b05fb8bdaa72d10355d30d873f591cecb2d331fbec8494c41fa4c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/src/inference/app.py",
+      "size": 1171,
+      "sha256": "ef9e2a1bcfe5811502bf6916102f373139a02c76e41f9e75e2ffc458d0e0fcd7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/src/grpc/echo.proto",
+      "size": 331,
+      "sha256": "9a5917af62f54b1d818758c7bed17278fcb8dbc38cf702274728a299359feb8d"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/src/grpc/server.js",
+      "size": 1034,
+      "sha256": "6411a0bda56504b59f861268b45cc4b70dcf031017c3556dfb671016f0d4703c"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_openai_enterprise_framework/openai_enterprise_framework/src/sdk/openaiforge.py",
+      "size": 838,
+      "sha256": "c6797a670ebc2af8ba8b9b6da3386e3bb445c60e3bd1e037afcb73741b647de5"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/src/OracleForge.java",
+      "size": 438,
+      "sha256": "c5f2575ce765a64b232b063e4969ab330b8a041872a41b98a44e9533880fd1d9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/src/DBManager.java",
+      "size": 700,
+      "sha256": "1deef7608976e2c4fe4ace411b5e09fa7e0266bcb73bd4a63dc98b75b0bc5059"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/terraform/main.tf",
+      "size": 446,
+      "sha256": "2a24c6ce07d733e7c11f32957c6866798a32c2fad402f7ed268274ea7f259fa7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/ansible/playbook.yml",
+      "size": 350,
+      "sha256": "af8f7da7fa154d1a9a4bc682c4972264880d9ccf2e19a35e8ce63ad51456fbbe"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/systemd/oracleforge.service",
+      "size": 296,
+      "sha256": "5fe3820849bd64f5fa9f1d5ba836f18047d975224982e5649bc02f6512ef90ae"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/setup.sh",
+      "size": 738,
+      "sha256": "65960d47a94c52196fe05ed5973489e14d2483564ff4b479da72ddf69ed37103"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/Dockerfile",
+      "size": 317,
+      "sha256": "4bb033879c6511e8e9285e9bd3472d888e49b95cec838002056cba4365ad89d8"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/Makefile",
+      "size": 329,
+      "sha256": "d354852b185c7944792a1d9473b9d615e62a23c8de25ee86e02020e538bc60d9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/README.md",
+      "size": 176,
+      "sha256": "926f9a15d1eb7a9111f78772e20bf5c1da112f265bfef6d3c4bf4d0e21989b61"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/LICENSE.md",
+      "size": 113,
+      "sha256": "073b78f595b586c4aeae81a5abf45d5b103da8834df8e883d0fb9d8f5706a9e3"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/pitch-deck.md",
+      "size": 84,
+      "sha256": "b6e352cf1a67f5a734cef3d667861633b668f20ca40a4323fb013c59cb48ed75"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/src/OracleForge.java",
+      "size": 438,
+      "sha256": "c5f2575ce765a64b232b063e4969ab330b8a041872a41b98a44e9533880fd1d9"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/src/DBManager.java",
+      "size": 700,
+      "sha256": "1deef7608976e2c4fe4ace411b5e09fa7e0266bcb73bd4a63dc98b75b0bc5059"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/terraform/main.tf",
+      "size": 446,
+      "sha256": "2a24c6ce07d733e7c11f32957c6866798a32c2fad402f7ed268274ea7f259fa7"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/ansible/playbook.yml",
+      "size": 350,
+      "sha256": "af8f7da7fa154d1a9a4bc682c4972264880d9ccf2e19a35e8ce63ad51456fbbe"
+    },
+    {
+      "path": "_unzipped_Archive/_unzipped_oracle_enterprise_framework/oracle_enterprise_framework/systemd/oracleforge.service",
+      "size": 296,
+      "sha256": "5fe3820849bd64f5fa9f1d5ba836f18047d975224982e5649bc02f6512ef90ae"
+    }
+  ]
+}

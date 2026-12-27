@@ -1,0 +1,39 @@
+{
+  "id": "jaxnexus",
+  "name": "JAXNexus",
+  "version": "0.2.0",
+  "api_version": "1.0",
+  "capabilities": [
+    "project:generate",
+    "inference:serve",
+    "factory:build",
+    "factory:test"
+  ],
+  "dependencies": [],
+  "optional_dependencies": [],
+  "permissions": [
+    "factory:generate",
+    "factory:build",
+    "factory:test"
+  ],
+  "resource_limits": {
+    "timeout_s": 120
+  },
+  "health_checks": [
+    "toolchain:python"
+  ],
+  "configuration_schema": "component.schema.json",
+  "supported_platforms": [
+    "linux",
+    "macos"
+  ],
+  "execution_modes": [
+    "local",
+    "isolated"
+  ],
+  "licensing_requirements": [
+    "project:generate"
+  ],
+  "language": "python",
+  "implementation_status": "implemented"
+}

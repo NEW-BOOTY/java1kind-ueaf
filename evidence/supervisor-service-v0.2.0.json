@@ -1,0 +1,29 @@
+{
+ "health": {
+  "status": "ok",
+  "service": "ueaf-supervisor",
+  "version": "0.2.0",
+  "worker_status": "RUNNING"
+ },
+ "status_before_crash": {
+  "status": "RUNNING",
+  "restarts": 0,
+  "worker_pid": 3128,
+  "worker_alive": true
+ },
+ "crashed_worker_pid": 3128,
+ "status_after_crash": {
+  "status": "RUNNING",
+  "restarts": 1,
+  "worker_pid": 3135,
+  "worker_alive": true
+ },
+ "stop_script_output": "supervisor stopped (pid 3127)",
+ "final_state": "STOPPED",
+ "events": [
+  "worker_started",
+  "worker_started",
+  "worker_restarted",
+  "service_stopped"
+ ]
+}

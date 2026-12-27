@@ -1,0 +1,37 @@
+{
+ "run": {
+  "ok": true,
+  "stdout": "pid 2\nuid 65534\nprocs 2\ntmp_write ok\netc PermissionError\nnet OSError\n",
+  "isolation": {
+   "runtime": "linux-namespaces+unshare+tmpfs",
+   "network": "none",
+   "namespaces": [
+    "mount",
+    "pid",
+    "ipc",
+    "uts",
+    "net"
+   ],
+   "uid": 65534,
+   "target_pid_in_ns": 2,
+   "maxrss_kb": 11388,
+   "copy_back": true
+  }
+ },
+ "host_tmp_leak": false,
+ "copy_back": "copyback-ok",
+ "memory_limit_128mb_vs_400mb_alloc": {
+  "exit_code": 1,
+  "ok": false
+ },
+ "diagnostics": {
+  "runtime": "linux-namespaces+unshare+tmpfs",
+  "unshare": "/usr/bin/unshare",
+  "python3": "/usr/bin/python3",
+  "docker": null,
+  "podman": null,
+  "bwrap": null,
+  "status": "READY",
+  "remediation": null
+ }
+}

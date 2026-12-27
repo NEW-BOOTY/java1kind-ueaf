@@ -1,0 +1,46 @@
+{
+  "findings": [
+    {
+      "id": "SEC-01",
+      "severity": "CRITICAL",
+      "title": "Private SSH key bundled in enterprise_automation.zip",
+      "detail": "OpenSSH ED25519 private key, comment devin-royal@programmer.net, fingerprint SHA256:3twstMKuy18xdoSprHDYUIhFc5nuWB+1bJlqgbWAXCM. Key value never reproduced. Excluded from cleaned bundle and platform. Rotation pending owner decision.",
+      "status": "OPEN_OWNER_ACTION"
+    },
+    {
+      "id": "SEC-02",
+      "severity": "HIGH",
+      "title": "Scripts download and execute remote code",
+      "detail": "Every setup.sh curl-pipes the Homebrew installer to bash when brew is missing; run_all/deploy_and_run_all eval generated command strings.",
+      "status": "DOCUMENTED_DO_NOT_RUN_UNREVIEWED"
+    },
+    {
+      "id": "SEC-03",
+      "severity": "MEDIUM",
+      "title": "Third-party GPL code (tsschecker) bundled with proprietary code",
+      "detail": "License contamination risk in diligence/sale contexts.",
+      "status": "ISOLATED"
+    },
+    {
+      "id": "SEC-04",
+      "severity": "MEDIUM",
+      "title": "Compiled binary of unknown provenance in Meta package",
+      "detail": "metaforge_telemetry, Mach-O x86_64 executable, no matching source in package.",
+      "status": "ISOLATED_NOT_EXECUTED"
+    },
+    {
+      "id": "SEC-05",
+      "severity": "LOW",
+      "title": "Framework.pdf password-protected",
+      "detail": "Content unverifiable in discovery.",
+      "status": "OPEN_OWNER_INPUT"
+    },
+    {
+      "id": "SEC-06",
+      "severity": "INFO",
+      "title": "No API keys/passwords/tokens found in own code",
+      "detail": "Credential-pattern scan across own-code files: zero hits.",
+      "status": "CLOSED"
+    }
+  ]
+}

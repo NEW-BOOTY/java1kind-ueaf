@@ -1,0 +1,121 @@
+{
+  "components": [
+    {
+      "id": "oracleforge",
+      "name": "OracleForge",
+      "purpose": "Oracle/Java/K8s generator framework",
+      "language": "Bash + Java sample",
+      "classification": "REFACTOR - IMPLEMENTED (toolchain-blocked)",
+      "rationale": "Modernized in v0.2: generates a JDK-stdlib Java records service + dependency-free tests and structurally validates the source. Compile/test raise BLOCKED_DEPENDENCY with a structured diagnostic because no JDK (javac/java) exists in this VM; nothing is simulated.",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "azureweave",
+      "name": "AzureWeave",
+      "purpose": "Microsoft/.NET/Azure generator framework",
+      "language": "Bash + C#",
+      "classification": "REFACTOR",
+      "rationale": "dotnet absent; own summary records dotnet-not-found failure",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "gobazelforge",
+      "name": "GoBazelForge",
+      "purpose": "Google/Go/Bazel generator framework",
+      "language": "Bash + Go",
+      "classification": "REFACTOR",
+      "rationale": "Go/Bazel absent; hello-grade sample ran historically",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "hackpulse",
+      "name": "HackPulse",
+      "purpose": "Meta/Hack/React generator framework",
+      "language": "Bash + JS/Hack",
+      "classification": "REBUILD",
+      "rationale": "Chosen for Phase 3 modernization as the Node factory: Node 24 available; HHVM absent and not required for the modernized JS service",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "watsonweft",
+      "name": "WatsonWeft",
+      "purpose": "IBM/Watson/K8s generator framework",
+      "language": "Bash + Java/COBOL samples",
+      "classification": "REFACTOR",
+      "rationale": "No IBM sample source in the individual package; generator docs only",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "lambdaloom",
+      "name": "LambdaLoom",
+      "purpose": "Amazon/AWS Lambda generator framework",
+      "language": "Bash + Python (modernized; original Rust sample superseded)",
+      "classification": "REBUILD",
+      "rationale": "Modernized in v0.2 as a Python 3.12 AWS Lambda factory (stdlib-only handler + local dev server + SAM template): Rust toolchain absent, Python is a first-class Lambda runtime, so the factory is fully generate/build/test qualified in this environment.",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "swiftsculpt",
+      "name": "SwiftSculpt",
+      "purpose": "Apple/Swift/Metal generator framework",
+      "language": "Bash + Swift",
+      "classification": "ISOLATE",
+      "rationale": "Swift toolchain is macOS-bound; cannot build/qualify in this Linux environment",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "jaxnexus",
+      "name": "JAXNexus",
+      "purpose": "OpenAI/JAX/PyTorch generator framework",
+      "language": "Bash + Python",
+      "classification": "REBUILD",
+      "rationale": "Chosen for Phase 3 modernization as the Python factory: strongest real sample logic (FastAPI inference); modernized to stdlib-only so it builds/tests with zero installs",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "meta-builder",
+      "name": "Enterprise Meta-Builder",
+      "purpose": "Plugin meta-builder for 8 governance projects (Chimera/Sentry/Aegis/Veritas/Synergy/Clarity/Orchard/Connect)",
+      "language": "Bash",
+      "classification": "ISOLATE",
+      "rationale": "Runs and logs correctly but audits are simulations; NOT integrated as a security engine. Platform implements real scanning separately.",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "enterprise-automation",
+      "name": "Enterprise Automation bundle",
+      "purpose": "Third-generation per-corp setup bundle + k8s/Jenkins/compose",
+      "language": "Bash/YAML",
+      "classification": "DEPRECATE",
+      "rationale": "Superseded by factories + platform engines; contains the SEC-01 key and SEC-03 third-party code; retained as evidence only",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "corporation-frameworks",
+      "name": "Corporation Framework packages (8)",
+      "purpose": "Individual per-corp packages with sample services",
+      "language": "Multi",
+      "classification": "REUSE",
+      "rationale": "Sample services and infra stubs harvested as design/reference for modernized factories",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "tsschecker",
+      "name": "tsschecker",
+      "purpose": "Third-party Apple TSS tool",
+      "language": "C",
+      "classification": "REJECT",
+      "rationale": "Not owner IP; GPL; excluded",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    },
+    {
+      "id": "framework-pdf",
+      "name": "Framework.pdf",
+      "purpose": "Unknown (password-protected)",
+      "language": "PDF",
+      "classification": "ISOLATE",
+      "rationale": "Unread; pending owner password",
+      "vendor_note": "Name is a discovery label only; no vendor endorsement, partnership, or certification is claimed."
+    }
+  ]
+}

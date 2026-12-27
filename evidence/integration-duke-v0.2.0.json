@@ -1,0 +1,89 @@
+{
+ "system": "duke",
+ "contract": "ueaf-duke-rest-v1",
+ "system_version": "0.2.0",
+ "version_matches_contract": true,
+ "checks": {
+  "endpoint:health": true,
+  "endpoint:status": true,
+  "endpoint:agents": true,
+  "endpoint:tasks": true,
+  "endpoint:audit_verify": true,
+  "error:unknown_route": true,
+  "error:missing_task": true,
+  "cross_boundary:task_visible_via_http": true
+ },
+ "observed": {
+  "endpoint:health": {
+   "status": 200,
+   "sample": {
+    "status": "ok",
+    "service": "duke"
+   }
+  },
+  "endpoint:status": {
+   "status": 200,
+   "sample": {
+    "task_count": 1,
+    "completed": 0,
+    "audit_chain_valid": true
+   }
+  },
+  "endpoint:agents": {
+   "status": 200,
+   "sample": []
+  },
+  "endpoint:tasks": {
+   "status": 200,
+   "sample": [
+    {
+     "id": "task-c2257b09cb9e",
+     "tenant_id": "default",
+     "objective": "UEAF v0.2 qualification probe",
+     "scope": {
+      "type": "local"
+     },
+     "state": "RECEIVED",
+     "trace_id": "tr-809b251fe3f3444f",
+     "authorized_capabilities": [],
+     "environment": {
+      "type": "local"
+     },
+     "resource_budget": {
+      "cpu_seconds": 120,
+      "memory_mb": 1024,
+      "wall_seconds": 600,
+      "max_output_bytes": 262144
+     },
+     "acceptance_criteria": [],
+     "verification_requirements": [],
+     "evidence_refs": [],
+     "recovery_strategy": "rollback_to_last_verified_state",
+     "plan_id": null,
+     "created_at": 1793388901.2277288,
+     "updated_at": 1793388901.2277288,
+     "result": null
+    }
+   ]
+  },
+  "endpoint:audit_verify": {
+   "status": 200,
+   "sample": {
+    "valid": true
+   }
+  },
+  "error:unknown_route": {
+   "status": 404,
+   "sample": {
+    "error": "not found"
+   }
+  },
+  "error:missing_task": {
+   "status": 404,
+   "sample": {
+    "error": "task not found"
+   }
+  }
+ },
+ "passed": true
+}

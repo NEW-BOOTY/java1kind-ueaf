@@ -1,0 +1,38 @@
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
+# UEAF Supervisor — systemd unit (for hosts where systemd is PID 1).
+#
+# In the Muse VM used for v0.2 qualification, systemd is NOT the init system
+# and its bus is unreachable (`systemd-run` fails with "Failed to connect to
+# bus"), so there the SAME daemon entry point is run via
+# deployment/supervisor-start.sh (setsid + pidfile). The unit below is the
+# production-shaped definition for a real host; it is delivered and syntax-
+# reviewable, and is NOT claimed as "installed/active" in this VM.
+#
+# Install on a real host:
+#   sudo cp deployment/ueaf-supervisor.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now ueaf-supervisor
+[Unit]
+Description=JAVA1KIND UEAF Supervisor Service
+After=network.target
+Documentation=file:OPERATIONS.md
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/java1kind-ueaf
+Environment=PYTHONPATH=/opt/java1kind-ueaf/source
+ExecStart=/usr/bin/python3 -m ueaf supervisor serve --run-dir /var/lib/ueaf-supervisor --port 8791
+Restart=on-failure
+RestartSec=5
+# The supervisor itself enforces a bounded worker-restart cap internally;
+# systemd restarts the SUPERVISOR only if it dies, capped here to avoid loops.
+StartLimitIntervalSec=300
+StartLimitBurst=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/ueaf-supervisor
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.

@@ -1,0 +1,14 @@
+{
+  "source_archive": "Archive_2_0_q4fh.zip",
+  "sha256": "e0176eb0c6b467ff139f2475fde5fff3f46a1996aa18e5711568b885635bca9a",
+  "size_bytes": 16206560,
+  "preservation": "Original bytes preserved unmodified at ~/workspace/user/files/Archive_2_0_q4fh.zip and ~/workspace/archive-2-0-audit/raw/ORIGINAL.zip",
+  "extraction_limits_applied": {
+    "max_depth": 5,
+    "path_traversal_guard": true,
+    "macos_metadata_skipped": true,
+    "scripts_executed_during_discovery": "none except Meta-Builder --help/--audit/--ai-assist (log-only) in isolated HOME"
+  },
+  "unpacked_file_count": 5726,
+  "unpacked_size_bytes": 83281221
+}

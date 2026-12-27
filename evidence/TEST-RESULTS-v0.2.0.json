@@ -1,0 +1,265 @@
+{
+ "generated_at": "2026-10-30T19:36:01Z",
+ "framework": "unittest",
+ "version": "0.2.0",
+ "tree": "fresh-copy (no __pycache__)",
+ "total": 63,
+ "passed": 63,
+ "failed": 0,
+ "skipped": 0,
+ "resource_warnings": "suite also run separately with -W always::ResourceWarning + tracemalloc: 0 warnings",
+ "tests": [
+  {
+   "name": "test_S10_commercial_entitlement_enforcement (test_ueaf.SynergyGateTests.test_S10_commercial_entitlement_enforcement)",
+   "result": "ok"
+  },
+  {
+   "name": "test_S1_cross_factory_workflow (test_ueaf.SynergyGateTests.test_S1_cross_factory_workflow)",
+   "result": "ok"
+  },
+  {
+   "name": "test_S2_shared_security_governance (test_ueaf.SynergyGateTests.test_S2_shared_security_governance)",
+   "result": "ok"
+  },
+  {
+   "name": "test_S3_unified_provenance (test_ueaf.SynergyGateTests.test_S3_unified_provenance)",
+   "result": "ok"
+  },
+  {
+   "name": "test_S4_cross_component_failure_recovery (test_ueaf.SynergyGateTests.test_S4_cross_component_failure_recovery)",
+   "result": "ok"
+  },
+  {
+   "name": "test_S5_unified_observability (test_ueaf.SynergyGateTests.test_S5_unified_observability)",
+   "result": "ok"
+  },
+  {
+   "name": "test_S6_independent_lifecycle (test_ueaf.SynergyGateTests.test_S6_independent_lifecycle)",
+   "result": "ok"
+  },
+  {
+   "name": "test_S7_shared_identity_authorization (test_ueaf.SynergyGateTests.test_S7_shared_identity_authorization)",
+   "result": "ok"
+  },
+  {
+   "name": "test_S8_unified_release_qualification (test_ueaf.SynergyGateTests.test_S8_unified_release_qualification)",
+   "result": "ok"
+  },
+  {
+   "name": "test_S9_capability_discovery (test_ueaf.SynergyGateTests.test_S9_capability_discovery)",
+   "result": "ok"
+  },
+  {
+   "name": "test_adapter_refuses_non_loopback (test_v2.DukeIntegrationTests.test_adapter_refuses_non_loopback)",
+   "result": "ok"
+  },
+  {
+   "name": "test_approval_checkpoint (test_ueaf.WorkflowTests.test_approval_checkpoint)",
+   "result": "ok"
+  },
+  {
+   "name": "test_both_factories_generate_build_test (test_ueaf.FactoryTests.test_both_factories_generate_build_test)",
+   "result": "ok"
+  },
+  {
+   "name": "test_bounded_recovery_and_exhaustion (test_ueaf.SupervisorTests.test_bounded_recovery_and_exhaustion)",
+   "result": "ok"
+  },
+  {
+   "name": "test_concurrent_contract_verifications (test_v2.ConcurrencyTests.test_concurrent_contract_verifications)",
+   "result": "ok"
+  },
+  {
+   "name": "test_contract_failure_is_detected_not_passed (test_v2.DukeIntegrationTests.test_contract_failure_is_detected_not_passed)",
+   "result": "ok"
+  },
+  {
+   "name": "test_contract_verification_live (test_v2.DukeIntegrationTests.test_contract_verification_live)",
+   "result": "ok"
+  },
+  {
+   "name": "test_daemon_http_api_and_graceful_shutdown (test_v2.SupervisorServiceTests.test_daemon_http_api_and_graceful_shutdown)",
+   "result": "ok"
+  },
+  {
+   "name": "test_demo_is_repeatable (test_v2.ReliabilityTests.test_demo_is_repeatable)",
+   "result": "ok"
+  },
+  {
+   "name": "test_diagnostics_record_absent_container_runtimes (test_v2.SandboxIsolationTests.test_diagnostics_record_absent_container_runtimes)",
+   "result": "ok"
+  },
+  {
+   "name": "test_duke_server_socket_closed_on_exit (test_v2.SocketHygieneTests.test_duke_server_socket_closed_on_exit)",
+   "result": "ok"
+  },
+  {
+   "name": "test_editions_and_tamper (test_ueaf.LicensingTests.test_editions_and_tamper)",
+   "result": "ok"
+  },
+  {
+   "name": "test_failed_workflow_evidence_survives_restart (test_v2.RecoveryTests.test_failed_workflow_evidence_survives_restart)",
+   "result": "ok"
+  },
+  {
+   "name": "test_fails_closed_when_runtime_missing (test_v2.SandboxIsolationTests.test_fails_closed_when_runtime_missing)",
+   "result": "ok"
+  },
+  {
+   "name": "test_failure_blocks_dependents_and_is_recorded (test_ueaf.WorkflowTests.test_failure_blocks_dependents_and_is_recorded)",
+   "result": "ok"
+  },
+  {
+   "name": "test_filesystem_isolation_and_copyback (test_v2.SandboxIsolationTests.test_filesystem_isolation_and_copyback)",
+   "result": "ok"
+  },
+  {
+   "name": "test_flaky_step_recovers_within_retry_budget (test_v2.ReliabilityTests.test_flaky_step_recovers_within_retry_budget)",
+   "result": "ok"
+  },
+  {
+   "name": "test_idempotency (test_ueaf.WorkflowTests.test_idempotency)",
+   "result": "ok"
+  },
+  {
+   "name": "test_jaxnexus_generated_suite_no_resource_warning (test_v2.SocketHygieneTests.test_jaxnexus_generated_suite_no_resource_warning)",
+   "result": "ok"
+  },
+  {
+   "name": "test_lambdaloom_full_pipeline (test_v2.NewFactoryTests.test_lambdaloom_full_pipeline)",
+   "result": "ok"
+  },
+  {
+   "name": "test_lambdaloom_generated_suite_no_resource_warning (test_v2.SocketHygieneTests.test_lambdaloom_generated_suite_no_resource_warning)",
+   "result": "ok"
+  },
+  {
+   "name": "test_lambdaloom_handler_contract_direct (test_v2.NewFactoryTests.test_lambdaloom_handler_contract_direct)",
+   "result": "ok"
+  },
+  {
+   "name": "test_lambdaloom_pipeline_repeated (test_v2.ReliabilityTests.test_lambdaloom_pipeline_repeated)",
+   "result": "ok"
+  },
+  {
+   "name": "test_loads_all_eight_factories (test_ueaf.RegistryTests.test_loads_all_eight_factories)",
+   "result": "ok"
+  },
+  {
+   "name": "test_loopback_posture_allows_local_http (test_v2.SandboxIsolationTests.test_loopback_posture_allows_local_http)",
+   "result": "ok"
+  },
+  {
+   "name": "test_memory_limit_enforced (test_v2.SandboxIsolationTests.test_memory_limit_enforced)",
+   "result": "ok"
+  },
+  {
+   "name": "test_missing_toolchain_is_blocked_not_success (test_ueaf.ToolchainTests.test_missing_toolchain_is_blocked_not_success)",
+   "result": "ok"
+  },
+  {
+   "name": "test_network_none_blocks_external_and_host_loopback (test_v2.SandboxIsolationTests.test_network_none_blocks_external_and_host_loopback)",
+   "result": "ok"
+  },
+  {
+   "name": "test_no_private_key_material_in_source_tree (test_v2.SocketHygieneTests.test_no_private_key_material_in_source_tree)",
+   "result": "ok"
+  },
+  {
+   "name": "test_oracleforge_blocked_without_jdk (test_v2.NewFactoryTests.test_oracleforge_blocked_without_jdk)",
+   "result": "ok"
+  },
+  {
+   "name": "test_oracleforge_generate_and_validate (test_v2.NewFactoryTests.test_oracleforge_generate_and_validate)",
+   "result": "ok"
+  },
+  {
+   "name": "test_parallel_isolated_runs_are_independent (test_v2.ConcurrencyTests.test_parallel_isolated_runs_are_independent)",
+   "result": "ok"
+  },
+  {
+   "name": "test_parallel_workflows_on_separate_engines (test_v2.ConcurrencyTests.test_parallel_workflows_on_separate_engines)",
+   "result": "ok"
+  },
+  {
+   "name": "test_pid_namespace_uid_and_proc_isolation (test_v2.SandboxIsolationTests.test_pid_namespace_uid_and_proc_isolation)",
+   "result": "ok"
+  },
+  {
+   "name": "test_policy_denies_secret_artifacts (test_ueaf.IdentityPolicyTests.test_policy_denies_secret_artifacts)",
+   "result": "ok"
+  },
+  {
+   "name": "test_policy_requires_approval_for_deploy (test_ueaf.IdentityPolicyTests.test_policy_requires_approval_for_deploy)",
+   "result": "ok"
+  },
+  {
+   "name": "test_provenance_verify_and_tamper (test_ueaf.SecurityArtifactTests.test_provenance_verify_and_tamper)",
+   "result": "ok"
+  },
+  {
+   "name": "test_python_and_node_ready (test_ueaf.ToolchainTests.test_python_and_node_ready)",
+   "result": "ok"
+  },
+  {
+   "name": "test_rbac (test_ueaf.IdentityPolicyTests.test_rbac)",
+   "result": "ok"
+  },
+  {
+   "name": "test_recovers_crashed_worker_and_persists_state (test_v2.SupervisorServiceTests.test_recovers_crashed_worker_and_persists_state)",
+   "result": "ok"
+  },
+  {
+   "name": "test_recovery_exhaustion_is_terminal (test_v2.SupervisorServiceTests.test_recovery_exhaustion_is_terminal)",
+   "result": "ok"
+  },
+  {
+   "name": "test_registry_reflects_new_factories (test_v2.NewFactoryTests.test_registry_reflects_new_factories)",
+   "result": "ok"
+  },
+  {
+   "name": "test_rejects_dependency_cycle (test_ueaf.RegistryTests.test_rejects_dependency_cycle)",
+   "result": "ok"
+  },
+  {
+   "name": "test_rejects_malformed_manifest (test_ueaf.RegistryTests.test_rejects_malformed_manifest)",
+   "result": "ok"
+  },
+  {
+   "name": "test_rejects_unknown_dependency_on_directory_load (test_ueaf.RegistryTests.test_rejects_unknown_dependency_on_directory_load)",
+   "result": "ok"
+  },
+  {
+   "name": "test_retry_recovers (test_ueaf.WorkflowTests.test_retry_recovers)",
+   "result": "ok"
+  },
+  {
+   "name": "test_run_preferred_records_isolation_mode (test_v2.ReliabilityTests.test_run_preferred_records_isolation_mode)",
+   "result": "ok"
+  },
+  {
+   "name": "test_sbom_lists_components_with_hashes (test_ueaf.SecurityArtifactTests.test_sbom_lists_components_with_hashes)",
+   "result": "ok"
+  },
+  {
+   "name": "test_secret_scan_finds_planted_key (test_ueaf.SecurityArtifactTests.test_secret_scan_finds_planted_key)",
+   "result": "ok"
+  },
+  {
+   "name": "test_states_and_success (test_ueaf.WorkflowTests.test_states_and_success)",
+   "result": "ok"
+  },
+  {
+   "name": "test_timeout_enforced (test_v2.SandboxIsolationTests.test_timeout_enforced)",
+   "result": "ok"
+  },
+  {
+   "name": "test_workflow_end_to_end_with_duke_step (test_v2.DukeIntegrationTests.test_workflow_end_to_end_with_duke_step)",
+   "result": "ok"
+  },
+  {
+   "name": "test_workflow_state_survives_engine_restart (test_v2.RecoveryTests.test_workflow_state_survives_engine_restart)",
+   "result": "ok"
+  }
+ ]
+}

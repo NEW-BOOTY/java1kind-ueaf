@@ -1,0 +1,33 @@
+{
+  "id": "gobazelforge",
+  "name": "GoBazelForge",
+  "version": "0.0.0-discovered",
+  "api_version": "1.0",
+  "capabilities": [],
+  "dependencies": [],
+  "optional_dependencies": [],
+  "permissions": [
+    "factory:generate",
+    "factory:build",
+    "factory:test"
+  ],
+  "resource_limits": {
+    "timeout_s": 120
+  },
+  "health_checks": [
+    "toolchain:go"
+  ],
+  "configuration_schema": "component.schema.json",
+  "supported_platforms": [
+    "linux",
+    "macos"
+  ],
+  "execution_modes": [
+    "local"
+  ],
+  "licensing_requirements": [
+    "project:generate"
+  ],
+  "language": "go",
+  "implementation_status": "discovered_not_implemented"
+}

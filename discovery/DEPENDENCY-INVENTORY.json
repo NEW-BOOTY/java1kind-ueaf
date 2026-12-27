@@ -1,0 +1,36 @@
+{
+  "python": {
+    "source": "meta framework bundled .venv (python 3.14, macOS)",
+    "packages_sample": [
+      "fastapi",
+      "pydantic",
+      "boto3 (sample app import)"
+    ],
+    "note": "venv is a build artifact, not a lockfile; no requirements.txt with pinned versions in corporation packages"
+  },
+  "node": {
+    "source": "meta framework graphql_api node_modules + package-lock.json (77,692 bytes)",
+    "note": "apollo-server family; node_modules bundled, not reproducible from lock alone in this audit"
+  },
+  "system_toolchains_required": {
+    "python3": "3.12.3 present",
+    "node": "v24.22.1 present",
+    "java/javac": "MISSING",
+    "go": "MISSING",
+    "rustc/cargo": "MISSING",
+    "dotnet": "MISSING",
+    "swift": "MISSING",
+    "hhvm": "MISSING",
+    "bazel": "MISSING",
+    "terraform": "MISSING",
+    "ansible": "MISSING"
+  },
+  "third_party_code": [
+    {
+      "name": "tsschecker",
+      "origin": "github.com/1Conan/tsschecker",
+      "license_family": "GPL",
+      "disposition": "ISOLATE - excluded from platform and cleaned bundle"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "generated_esc_line": "return s.replace(\"\\\\\", \"\\\\\\\\\").replace(\"\\\"\", \"\\\\\\\"\");",
+ "literals_decoded_java_semantics": [
+  "\\\\",
+  "\\\\\\\\",
+  "\"",
+  "\\\\\""
+ ],
+ "expected_decoded": [
+  "\\",
+  "\\\\",
+  "\"",
+  "\\\""
+ ],
+ "semantics_check": "esc('a\"b\\c') == 'a\\\"b\\\\c' (backslash doubled, quote escaped)",
+ "scanner_on_generated_sources": [],
+ "scanner_on_prefix_defect_shape": [
+  "App.java:1: backslash outside string literal",
+  "App.java:1: backslash outside string literal",
+  "App.java:1: unterminated string literal"
+ ],
+ "host_javac_status": "no JDK in build VM; javac verification is the owner's Mac re-run (Temurin 21 present there)"
+}
